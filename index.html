@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巴菲特选股漫画馆</title>
+<meta name="description" content="用漫画讲透巴菲特与芒格的投资原则，附选股检查表与内在价值计算器。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141414; --paper:#fffdf4; --yellow:#ffd23f; --red:#ee4035; --blue:#2e86de;
+  --cyan:#3ec1d3; --green:#3bb273; --pink:#ff7aa2; --orange:#ff9f1c; --purple:#8e6fd8;
+  --shadow:6px 6px 0 var(--ink);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink); font-family:"Noto Sans SC",system-ui,sans-serif; line-height:1.65;
+  background-color:#ffe9a8;
+  background-image:radial-gradient(rgba(238,64,53,.18) 1.6px, transparent 1.8px);
+  background-size:14px 14px;
+  overflow-x:hidden;
+}
+h1,h2,h3,.fun{font-family:"ZCOOL KuaiLe","Bangers",sans-serif;font-weight:400;letter-spacing:.5px}
+.en{font-family:"Bangers",sans-serif;letter-spacing:1.5px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:4px solid var(--yellow)}
+nav .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+nav .logo{font-family:"Bangers";color:var(--yellow);font-size:22px;margin-right:10px;white-space:nowrap}
+nav a{color:#fff;text-decoration:none;font-family:"ZCOOL KuaiLe";font-size:16px;padding:4px 12px;border-radius:20px;white-space:nowrap;border:2px solid transparent}
+nav a:hover{border-color:var(--yellow);color:var(--yellow)}
+
+/* HERO */
+.hero{padding:40px 0 30px}
+.hero-panel{position:relative;background:var(--paper);border:5px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:28px 24px 0;overflow:hidden}
+.burst{position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg, #fff3c4 0 6deg, #fffdf4 6deg 12deg);z-index:0;animation:spin 80s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-inner{position:relative;z-index:1;text-align:center}
+.kicker{display:inline-block;background:var(--red);color:#fff;border:3px solid var(--ink);padding:2px 14px;font-family:"Bangers";font-size:20px;transform:rotate(-3deg);box-shadow:4px 4px 0 var(--ink)}
+.hero h1{font-size:clamp(40px,8vw,88px);margin:14px 0 4px;line-height:1.1;color:var(--yellow);
+  -webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:6px 6px 0 var(--ink)}
+.hero p.sub{font-size:clamp(16px,2.4vw,22px);margin:0 auto 10px;max-width:720px;font-weight:700}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end;margin-top:20px}
+.char{position:relative;display:flex;flex-direction:column;align-items:center}
+.char svg{width:min(260px,100%);height:auto;display:block}
+.char .name{font-family:"ZCOOL KuaiLe";font-size:22px;background:var(--ink);color:#fff;padding:2px 16px;margin-top:-4px;width:100%;text-align:center}
+.bubble{position:relative;background:#fff;border:3px solid var(--ink);border-radius:22px;padding:10px 14px;font-family:"ZCOOL KuaiLe";font-size:clamp(14px,2vw,19px);box-shadow:4px 4px 0 var(--ink);margin-bottom:16px;max-width:300px;line-height:1.4}
+.bubble:after{content:"";position:absolute;bottom:-18px;left:50%;width:22px;height:22px;background:#fff;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:translateX(-50%) rotate(45deg) skew(12deg,12deg)}
+.bob{animation:bob 3s ease-in-out infinite}
+.bob.d2{animation-delay:1.5s}
+@keyframes bob{50%{transform:translateY(-6px)}}
+
+/* SECTION HEADERS */
+section{padding:40px 0}
+.chapter{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.chapter .no{font-family:"Bangers";font-size:28px;background:var(--ink);color:var(--yellow);padding:4px 14px;transform:rotate(-4deg)}
+.chapter h2{margin:0;font-size:clamp(30px,5vw,48px);color:#fff;-webkit-text-stroke:2px var(--ink);paint-order:stroke fill;text-shadow:4px 4px 0 var(--ink)}
+.chapter .tag{font-family:"ZCOOL KuaiLe";background:#fff;border:3px solid var(--ink);padding:2px 12px;font-size:16px}
+.lead{background:#fff;border:3px solid var(--ink);box-shadow:var(--shadow);padding:14px 18px;margin:0 0 26px;font-size:17px;position:relative}
+.lead b{background:var(--yellow);padding:0 4px}
+
+/* COMIC PANELS */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.panel{position:relative;background:var(--paper);border:4px solid var(--ink);box-shadow:var(--shadow);padding:16px 16px 18px;transition:transform .2s, box-shadow .2s}
+.panel:nth-child(3n+1){transform:rotate(-.8deg)}
+.panel:nth-child(3n+2){transform:rotate(.6deg)}
+.panel:hover{transform:translate(-3px,-3px) rotate(0);box-shadow:10px 10px 0 var(--ink)}
+.panel .num{position:absolute;top:-16px;left:-12px;width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;border:3px solid var(--ink);display:grid;place-items:center;font-family:"Bangers";font-size:22px}
+.panel .icon{font-size:44px;line-height:1;margin:4px 0 6px;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.25))}
+.panel h3{margin:0 0 6px;font-size:24px;line-height:1.25}
+.panel .q{font-family:"ZCOOL KuaiLe";background:var(--c,var(--yellow));border:2px solid var(--ink);padding:6px 10px;margin:8px 0;font-size:16px;line-height:1.45;position:relative}
+.panel p{margin:6px 0 0;font-size:15px}
+.panel .how{margin-top:10px;font-size:14px;border-top:2px dashed var(--ink);padding-top:8px}
+.panel .how b{color:var(--red)}
+.pow{position:absolute;top:-14px;right:-10px;background:var(--yellow);border:3px solid var(--ink);font-family:"Bangers";font-size:18px;padding:0 10px;transform:rotate(8deg)}
+
+/* MUNGER section color */
+#munger{background:linear-gradient(transparent 0 0)}
+#munger .panel .num{background:var(--blue)}
+
+/* STRIP: compound */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);border:5px solid var(--ink);box-shadow:var(--shadow);background:var(--ink);gap:5px;margin-top:10px}
+.strip > div{background:#fff;padding:14px;min-height:180px;position:relative;display:flex;flex-direction:column;justify-content:space-between}
+.strip .cap{font-family:"ZCOOL KuaiLe";font-size:17px;background:var(--yellow);border:2px solid var(--ink);padding:2px 8px;align-self:flex-start}
+.strip .big{font-size:56px;text-align:center;line-height:1}
+.strip .t{font-size:14px}
+@media (max-width:760px){.strip{grid-template-columns:1fr 1fr}}
+
+/* TOOLS */
+.tool{background:#fff;border:5px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:22px;position:relative}
+.tool-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}
+@media (max-width:860px){.tool-grid{grid-template-columns:1fr}}
+.qitem{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:2px dashed #ccc}
+.qitem:last-child{border-bottom:none}
+.qitem .qt{flex:1;font-size:15px}
+.qitem .qt b{display:block;font-size:16px}
+.qitem .qt small{color:#555}
+.yn{display:flex;border:3px solid var(--ink);flex-shrink:0}
+.yn button{font-family:"ZCOOL KuaiLe";font-size:15px;border:0;background:#fff;padding:4px 10px;cursor:pointer;min-width:44px}
+.yn button+button{border-left:3px solid var(--ink)}
+.yn button.on.y{background:var(--green);color:#fff}
+.yn button.on.n{background:var(--red);color:#fff}
+.yn button.on.u{background:#bbb}
+.group-title{font-family:"ZCOOL KuaiLe";font-size:20px;background:var(--ink);color:var(--yellow);display:inline-block;padding:2px 12px;margin:14px 0 4px}
+.group-title:first-child{margin-top:0}
+.verdict{position:sticky;top:70px;align-self:start;text-align:center}
+.meter{height:34px;border:4px solid var(--ink);background:#eee;position:relative;margin:10px 0 6px;overflow:hidden}
+.meter .fill{height:100%;width:0;background:repeating-linear-gradient(45deg,var(--green) 0 12px,#56c98a 12px 24px);transition:width .5s cubic-bezier(.3,1.6,.5,1)}
+.meter .lbl{position:absolute;inset:0;display:grid;place-items:center;font-family:"Bangers";font-size:22px;color:var(--ink)}
+.score-big{font-family:"Bangers";font-size:72px;line-height:1;color:var(--red);-webkit-text-stroke:2px var(--ink);text-shadow:4px 4px 0 var(--ink)}
+.verdict .bubble{max-width:none;margin:14px 0 22px;text-align:left}
+.verdict .bubble:after{left:40px}
+.mini-face{width:110px;height:auto}
+.btn{font-family:"ZCOOL KuaiLe";font-size:17px;background:var(--yellow);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:6px 16px;cursor:pointer;color:var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.flags{text-align:left;font-size:14px;margin-top:8px}
+.flags li{margin:3px 0}
+
+/* calculator */
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:520px){.fields{grid-template-columns:1fr}}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:3px}
+.field input{width:100%;font-size:17px;padding:8px 10px;border:3px solid var(--ink);font-family:inherit;background:var(--paper)}
+.field input:focus{outline:none;background:#fff7cf}
+.field small{color:#555;font-size:12px}
+.result-box{border:4px solid var(--ink);background:var(--paper);padding:14px;margin-top:14px}
+.rrow{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed #aaa;font-size:15px}
+.rrow b{font-family:"Bangers";font-size:22px;letter-spacing:1px}
+.stamp{display:inline-block;font-family:"ZCOOL KuaiLe";font-size:26px;border:4px solid currentColor;padding:2px 16px;transform:rotate(-6deg);margin:12px 0 4px}
+
+/* DON'TS */
+.donts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.dont{background:#fff;border:4px solid var(--ink);padding:14px;position:relative;box-shadow:5px 5px 0 var(--ink)}
+.dont:before{content:"✖";position:absolute;top:-16px;right:-10px;width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;border:3px solid var(--ink);display:grid;place-items:center;font-size:18px}
+.dont h3{margin:0 0 4px;font-size:21px}
+.dont p{margin:0;font-size:14px}
+
+/* QUOTES */
+.qwall{background:var(--ink);border:5px solid var(--ink);box-shadow:10px 10px 0 var(--red);padding:30px 20px;text-align:center;color:#fff;position:relative}
+.qwall .qtext{font-family:"ZCOOL KuaiLe";font-size:clamp(22px,4vw,38px);line-height:1.35;min-height:2.8em;display:grid;place-items:center;color:var(--yellow)}
+.qwall .who{font-family:"Bangers";font-size:20px;margin-top:8px;color:var(--cyan)}
+.qwall .btn{margin-top:14px}
+
+/* COMPARE */
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:0;border:5px solid var(--ink);box-shadow:var(--shadow);background:#fff}
+.vs > div{padding:16px}
+.vs .mid{background:var(--red);color:#fff;font-family:"Bangers";font-size:44px;display:grid;place-items:center;padding:10px;border-left:4px solid var(--ink);border-right:4px solid var(--ink)}
+.vs h3{margin:0 0 8px;font-size:24px}
+.vs ul{margin:0;padding-left:20px;font-size:15px}
+.vs li{margin:4px 0}
+@media (max-width:700px){.vs{grid-template-columns:1fr}.vs .mid{border:none;border-top:4px solid var(--ink);border-bottom:4px solid var(--ink)}}
+
+footer{background:var(--ink);color:#ddd;padding:26px 0;margin-top:40px;font-size:13px;text-align:center}
+footer b{color:var(--yellow)}
+
+.reveal{opacity:0;transform:translateY(24px) scale(.97)}
+.reveal.in{opacity:1;transform:none;transition:opacity .5s, transform .5s cubic-bezier(.3,1.5,.5,1)}
+@media (prefers-reduced-motion:reduce){.burst,.bob{animation:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="logo">BUFFETT ✦ MUNGER</span>
+    <a href="#buffett">巴菲特原则</a>
+    <a href="#munger">芒格思维</a>
+    <a href="#snowball">滚雪球</a>
+    <a href="#checklist">选股检查表</a>
+    <a href="#calc">内在价值</a>
+    <a href="#donts">禁忌清单</a>
+    <a href="#quotes">金句墙</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-panel">
+      <div class="burst"></div>
+      <div class="hero-inner">
+        <span class="kicker">VALUE INVESTING COMICS!</span>
+        <h1>巴菲特选股漫画馆</h1>
+        <p class="sub">奥马哈的两位老爷子，用 60 年时间证明了一件事：<br>用合理的价格买入优秀的公司，然后——耐心等待。</p>
+        <div class="duo">
+          <div class="char">
+            <div class="bubble bob">"规则一：永远别亏钱。<br>规则二：永远别忘记规则一！"</div>
+            <svg viewBox="0 0 220 230" aria-label="卡通巴菲特">
+              <!-- body -->
+              <path d="M30 230 Q40 165 110 160 Q180 165 190 230Z" fill="#2c3e66" stroke="#141414" stroke-width="5"/>
+              <path d="M88 162 L110 200 L132 162Z" fill="#fff" stroke="#141414" stroke-width="4"/>
+              <path d="M104 172 L116 172 L120 225 L110 232 L100 225Z" fill="#ee4035" stroke="#141414" stroke-width="4"/>
+              <!-- head -->
+              <ellipse cx="110" cy="100" rx="62" ry="68" fill="#ffd9b8" stroke="#141414" stroke-width="5"/>
+              <ellipse cx="47" cy="108" rx="10" ry="16" fill="#ffd9b8" stroke="#141414" stroke-width="4"/>
+              <ellipse cx="173" cy="108" rx="10" ry="16" fill="#ffd9b8" stroke="#141414" stroke-width="4"/>
+              <!-- hair -->
+              <path d="M50 78 Q48 30 100 28 Q160 22 172 70 Q160 52 140 50 Q150 40 128 38 Q110 50 92 42 Q80 56 60 56 Q54 66 50 78Z" fill="#f2f2f2" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+              <!-- brows -->
+              <path d="M70 72 Q84 62 98 70" stroke="#141414" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <path d="M122 70 Q136 62 150 72" stroke="#141414" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <!-- glasses -->
+              <rect x="62" y="80" width="42" height="32" rx="10" fill="#fff" fill-opacity=".55" stroke="#141414" stroke-width="5"/>
+              <rect x="116" y="80" width="42" height="32" rx="10" fill="#fff" fill-opacity=".55" stroke="#141414" stroke-width="5"/>
+              <path d="M104 92 L116 92" stroke="#141414" stroke-width="5"/>
+              <circle cx="84" cy="97" r="6" fill="#141414"/><circle cx="137" cy="97" r="6" fill="#141414"/>
+              <circle cx="86" cy="95" r="2" fill="#fff"/><circle cx="139" cy="95" r="2" fill="#fff"/>
+              <!-- nose & smile -->
+              <path d="M110 108 Q100 128 112 130" stroke="#141414" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <path d="M80 140 Q110 170 140 140" stroke="#141414" stroke-width="5" fill="#fff" stroke-linejoin="round"/>
+              <ellipse cx="70" cy="128" rx="9" ry="6" fill="#ff9e9e" opacity=".7"/>
+              <ellipse cx="150" cy="128" rx="9" ry="6" fill="#ff9e9e" opacity=".7"/>
+              <!-- cola -->
+              <g transform="translate(176 150) rotate(12)">
+                <path d="M6 0 L18 0 L18 10 Q26 18 24 30 L24 62 Q24 70 12 70 Q0 70 0 62 L0 30 Q-2 18 6 10Z" fill="#c0392b" stroke="#141414" stroke-width="4"/>
+                <rect x="0" y="34" width="24" height="12" fill="#fff" stroke="#141414" stroke-width="3"/>
+              </g>
+            </svg>
+            <div class="name">沃伦·巴菲特 · 股神</div>
+          </div>
+          <div class="char">
+            <div class="bubble bob d2">"反过来想，总是反过来想。<br>我没什么要补充的。"</div>
+            <svg viewBox="0 0 220 230" aria-label="卡通芒格">
+              <path d="M30 230 Q40 165 110 160 Q180 165 190 230Z" fill="#555c66" stroke="#141414" stroke-width="5"/>
+              <path d="M88 162 L110 196 L132 162Z" fill="#fff" stroke="#141414" stroke-width="4"/>
+              <path d="M96 176 L110 184 L124 176 L124 192 L110 184 L96 192Z" fill="#2e86de" stroke="#141414" stroke-width="3.5" stroke-linejoin="round"/>
+              <!-- head (longer) -->
+              <ellipse cx="110" cy="98" rx="58" ry="72" fill="#ffd2ae" stroke="#141414" stroke-width="5"/>
+              <ellipse cx="52" cy="108" rx="10" ry="17" fill="#ffd2ae" stroke="#141414" stroke-width="4"/>
+              <ellipse cx="168" cy="108" rx="10" ry="17" fill="#ffd2ae" stroke="#141414" stroke-width="4"/>
+              <!-- side hair (bald top) -->
+              <path d="M54 92 Q50 60 66 48" stroke="#e6e6e6" stroke-width="12" fill="none" stroke-linecap="round"/>
+              <path d="M166 92 Q170 60 154 48" stroke="#e6e6e6" stroke-width="12" fill="none" stroke-linecap="round"/>
+              <path d="M90 36 Q110 30 128 36" stroke="#141414" stroke-width="3" fill="none" opacity=".35"/>
+              <!-- thick glasses -->
+              <rect x="62" y="78" width="44" height="34" rx="6" fill="#fff" fill-opacity=".5" stroke="#141414" stroke-width="7"/>
+              <rect x="114" y="78" width="44" height="34" rx="6" fill="#fff" fill-opacity=".5" stroke="#141414" stroke-width="7"/>
+              <path d="M106 92 L114 92" stroke="#141414" stroke-width="6"/>
+              <!-- squint eyes -->
+              <path d="M76 97 Q84 91 92 97" stroke="#141414" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <path d="M128 97 Q136 91 144 97" stroke="#141414" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <path d="M70 72 L98 70" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
+              <path d="M122 70 L150 72" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
+              <path d="M110 108 Q102 130 116 130" stroke="#141414" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <!-- skeptical mouth -->
+              <path d="M86 148 Q106 140 136 146" stroke="#141414" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <!-- book -->
+              <g transform="translate(6 168) rotate(-10)">
+                <rect x="0" y="0" width="46" height="56" fill="#3bb273" stroke="#141414" stroke-width="4"/>
+                <path d="M8 14 H38 M8 24 H38 M8 34 H30" stroke="#141414" stroke-width="3"/>
+              </g>
+            </svg>
+            <div class="name">查理·芒格 · 智者</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- BUFFETT -->
+<section id="buffett">
+  <div class="wrap">
+    <div class="chapter"><span class="no">CH.1</span><h2>巴菲特的十大选股原则</h2><span class="tag">买股票 = 买生意</span></div>
+    <p class="lead reveal">巴菲特的老师格雷厄姆教他<b>"捡烟蒂"</b>——用极低价格买平庸公司；芒格把他推向了<b>"以合理价格买伟大公司"</b>。下面这十格漫画，就是这套方法论的全部骨架。</p>
+    <div class="grid">
+      <article class="panel reveal" style="--c:#ffd23f"><span class="num">1</span><div class="icon">🏪</div>
+        <h3>买股票就是买公司</h3>
+        <div class="q">"如果你不愿意持有一只股票十年，那就连十分钟都不要持有。"</div>
+        <p>股票不是彩票代码，而是一门生意的一部分所有权。问自己：如果这家公司明天退市、五年不能交易，我还愿意拥有它吗？</p>
+        <div class="how"><b>怎么做：</b>用"收购整家公司"的眼光去审视它的生意、管理层和价格。</div>
+      </article>
+      <article class="panel reveal" style="--c:#3ec1d3"><span class="num">2</span><div class="icon">⭕</div>
+        <h3>能力圈</h3>
+        <div class="q">"能力圈有多大并不重要，知道它的边界在哪里才重要。"</div>
+        <p>只投资你真正看得懂的生意：它靠什么赚钱、十年后大概率是什么样子。看不懂的，直接放进"太难"的筐里。</p>
+        <div class="how"><b>怎么做：</b>能用三句话向小学生讲清这家公司怎么赚钱，才算在能力圈内。</div>
+      </article>
+      <article class="panel reveal" style="--c:#ff9f1c"><span class="num">3</span><div class="icon">🏰</div>
+        <h3>宽阔的护城河</h3>
+        <div class="q">"我们喜欢的是有护城河保护的城堡，而且护城河还在不断加宽。"</div>
+        <p>护城河 = 持久的竞争优势：品牌（可口可乐）、成本优势、网络效应、转换成本、特许经营权。没有护城河，高利润会被竞争者吃光。</p>
+        <div class="how"><b>怎么做：</b>问"如果给我 100 亿，我能打败它吗？"答案越接近"不能"越好。</div>
+      </article>
+      <article class="panel reveal" style="--c:#ff7aa2"><span class="num">4</span><div class="icon">💰</div>
+        <h3>定价权</h3>
+        <div class="q">"评估一家企业最重要的单一指标就是定价权。"</div>
+        <p>能涨价而不丢客户的公司，天然抵御通胀。喜诗糖果每年都涨价，顾客依然排队买。</p>
+        <div class="how"><b>怎么做：</b>看毛利率是否长期稳定或上升，看涨价后销量是否坚挺。</div>
+      </article>
+      <article class="panel reveal" style="--c:#3bb273"><span class="num">5</span><div class="icon">📈</div>
+        <h3>持续的高资本回报</h3>
+        <div class="q">"长期看，股票的回报率会趋近于公司的净资产收益率。"</div>
+        <p>长期 ROE 稳定在 15% 以上、且不靠高杠杆撑起来的公司，是复利机器。看十年，不看一年。</p>
+        <div class="how"><b>怎么做：</b>检查 10 年 ROE / ROIC、负债率、自由现金流是否持续为正。</div>
+      </article>
+      <article class="panel reveal" style="--c:#8e6fd8"><span class="num">6</span><div class="icon">🤝</div>
+        <h3>德才兼备的管理层</h3>
+        <div class="q">"找人要看三点：正直、聪明、有活力。如果没有第一点，后两点会害死你。"</div>
+        <p>好的管理层像主人一样分配资本：坦诚承认错误，不乱并购，股价低时回购，没有好项目就分红。</p>
+        <div class="how"><b>怎么做：</b>读历年致股东信，对比"当年说的"和"后来做的"。</div>
+      </article>
+      <article class="panel reveal" style="--c:#ffd23f"><span class="num">7</span><div class="icon">🛟</div>
+        <h3>安全边际</h3>
+        <div class="q">"价格是你付出的，价值是你得到的。"</div>
+        <p>只在价格明显低于内在价值时买入。这道"缓冲垫"能容纳你的判断错误和坏运气。</p>
+        <div class="how"><b>怎么做：</b>估算内在价值后打七折甚至五折再出手（试试下方计算器）。</div>
+      </article>
+      <article class="panel reveal" style="--c:#3ec1d3"><span class="num">8</span><div class="icon">🎭</div>
+        <h3>市场先生</h3>
+        <div class="q">"别人贪婪时我恐惧，别人恐惧时我贪婪。"</div>
+        <p>市场先生是个情绪化的合伙人，每天给你报价。他是来服务你的，不是来指导你的——报价离谱时捡便宜，其余时间无视他。</p>
+        <div class="how"><b>怎么做：</b>大跌时打开你的"心愿清单"，而不是打开恐慌新闻。</div>
+      </article>
+      <article class="panel reveal" style="--c:#ff9f1c"><span class="num">9</span><div class="icon">🐢</div>
+        <h3>长期持有，少动为妙</h3>
+        <div class="q">"我们最喜欢的持有期是：永远。"</div>
+        <p>好公司会随时间创造价值，频繁交易只会制造税费和错误。巴菲特持有可口可乐超过三十年。</p>
+        <div class="how"><b>怎么做：</b>想象你一生只有一张 20 个孔的打孔卡，每投一次打一个孔。</div>
+      </article>
+      <article class="panel reveal" style="--c:#ff7aa2"><span class="num">10</span><div class="icon">🙅</div>
+        <h3>永远别亏钱</h3>
+        <div class="q">"规则一：永远不要亏钱。规则二：永远不要忘记规则一。"</div>
+        <p>亏 50% 需要涨 100% 才能回本。避免永久性损失，比追求高收益重要得多。远离杠杆，远离看不懂的东西。</p>
+        <div class="how"><b>怎么做：</b>买入前先问"最坏会怎样？我能承受吗？"</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SNOWBALL -->
+<section id="snowball">
+  <div class="wrap">
+    <div class="chapter"><span class="no">CH.2</span><h2>滚雪球：复利四格漫画</h2><span class="tag">湿的雪 + 长的坡</span></div>
+    <div class="strip reveal">
+      <div><span class="cap">① 找湿雪</span><div class="big">❄️</div><div class="t">高 ROE、护城河宽的好公司——雪够黏，才滚得大。</div></div>
+      <div><span class="cap">② 找长坡</span><div class="big">⛰️</div><div class="t">行业足够长寿，需求不会消失。时间是好公司的朋友。</div></div>
+      <div><span class="cap">③ 别乱踢</span><div class="big">🦶</div><div class="t">别频繁打断复利。"复利第一条：除非必要，永远不要打断它。"</div></div>
+      <div><span class="cap">④ 等雪球变大</span><div class="big">☃️</div><div class="t" id="snowfact">1 万元 × 年化 20% × 30 年 ≈ 237 万元。巴菲特 99% 的财富是 50 岁之后赚的。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MUNGER -->
+<section id="munger">
+  <div class="wrap">
+    <div class="chapter"><span class="no">CH.3</span><h2>芒格的思维武器库</h2><span class="tag">先学会不做蠢事</span></div>
+    <p class="lead reveal">巴菲特说芒格让他<b>"从猩猩进化成了人"</b>。芒格的武器不是公式，而是一套<b>思考方式</b>：多学科模型、逆向思考、对人性弱点的深刻警觉。</p>
+    <div class="grid">
+      <article class="panel reveal" style="--c:#3ec1d3"><span class="num">1</span><div class="icon">🔄</div>
+        <h3>逆向思维</h3>
+        <div class="q">"如果我知道自己会死在哪里，我就永远不去那个地方。"</div>
+        <p>不问"怎样才能成功"，先问"怎样必然失败"，然后避开它们。选股时先列出这家公司可能被干掉的所有方式。</p>
+      </article>
+      <article class="panel reveal" style="--c:#ffd23f"><span class="num">2</span><div class="icon">🧩</div>
+        <h3>多元思维模型</h3>
+        <div class="q">"手里只有锤子的人，看什么都像钉子。"</div>
+        <p>把心理学、经济学、数学、物理、生物学的核心模型组成"格栅"。复利、临界点、规模效应、进化、概率……交叉验证一个判断。</p>
+      </article>
+      <article class="panel reveal" style="--c:#ff9f1c"><span class="num">3</span><div class="icon">🥕</div>
+        <h3>激励的力量</h3>
+        <div class="q">"给我看激励机制，我就告诉你结果会怎样。"</div>
+        <p>人会对激励作出反应。看管理层薪酬挂钩的是什么：股价短期表现？规模扩张？还是长期每股价值？</p>
+      </article>
+      <article class="panel reveal" style="--c:#ff7aa2"><span class="num">4</span><div class="icon">🧠</div>
+        <h3>人类误判心理学</h3>
+        <div class="q">"人类误判的 25 个原因，你要像飞行员背清单一样熟悉。"</div>
+        <p>确认偏误、从众、损失厌恶、过度自信、承诺一致性、被剥夺超级反应……在下单前逐一自检：我是不是被情绪绑架了？</p>
+      </article>
+      <article class="panel reveal" style="--c:#3bb273"><span class="num">5</span><div class="icon">🪑</div>
+        <h3>坐着不动的投资法</h3>
+        <div class="q">"赚大钱靠的不是买卖，而是等待。"</div>
+        <p>找到伟大的公司后，最难也最赚钱的事是：什么都不做。耐心本身就是竞争优势。</p>
+      </article>
+      <article class="panel reveal" style="--c:#8e6fd8"><span class="num">6</span><div class="icon">🎯</div>
+        <h3>集中下重注</h3>
+        <div class="q">"聪明人在机会来临时会下重注，其余时间按兵不动。"</div>
+        <p>好机会一生只有寥寥几个。真正看准时，要敢于重仓；而不是撒胡椒面，买一堆自己不了解的东西。</p>
+      </article>
+      <article class="panel reveal" style="--c:#ffd23f"><span class="num">7</span><div class="icon">⚖️</div>
+        <h3>机会成本</h3>
+        <div class="q">"你手头最好的机会，就是衡量新机会的标尺。"</div>
+        <p>一个新投资不该只和"零"比，而要和你已有的最佳选择比。不比现有持仓更好？那就不买。</p>
+      </article>
+      <article class="panel reveal" style="--c:#3ec1d3"><span class="num">8</span><div class="icon">📋</div>
+        <h3>检查清单</h3>
+        <div class="q">"没有什么比检查清单更能避免低级错误。"</div>
+        <p>飞行员靠清单起飞，投资者也该靠清单下单。把所有教训写成清单，每次买入前过一遍（见 CH.5）。</p>
+      </article>
+      <article class="panel reveal" style="--c:#ff9f1c"><span class="num">9</span><div class="icon">🙃</div>
+        <h3>避免愚蠢，而非追求聪明</h3>
+        <div class="q">"我们的长期优势，来自持续地不做蠢事，而不是努力变得聪明。"</div>
+        <p>赢家往往是犯错最少的人。少做决定，做对的决定，就足以跑赢大多数人。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VS -->
+<section>
+  <div class="wrap">
+    <div class="chapter"><span class="no">CH.4</span><h2>烟蒂股 VS 伟大公司</h2><span class="tag">巴菲特的进化</span></div>
+    <div class="vs reveal">
+      <div>
+        <h3>🚬 早期：格雷厄姆式烟蒂股</h3>
+        <ul>
+          <li>价格远低于净资产/清算价值</li>
+          <li>生意平庸，甚至在衰退</li>
+          <li>"捡起来还能吸最后一口"</li>
+          <li>需要不断找新标的、不断卖出</li>
+          <li>典型：早年的伯克希尔纺织厂（后来他承认是大错）</li>
+        </ul>
+      </div>
+      <div class="mid">VS</div>
+      <div>
+        <h3>👑 后期：芒格式伟大公司</h3>
+        <ul>
+          <li>"以合理价格买入伟大公司，远胜以伟大价格买入平庸公司"</li>
+          <li>宽护城河、高 ROE、少资本开支</li>
+          <li>时间是朋友，可以持有几十年</li>
+          <li>复利替你干活，交易越少越好</li>
+          <li>典型：喜诗糖果、可口可乐、苹果</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section id="checklist">
+  <div class="wrap">
+    <div class="chapter"><span class="no">CH.5</span><h2>选股检查表</h2><span class="tag">拿一只股票来过关！</span></div>
+    <div class="tool reveal">
+      <span class="pow">TRY IT!</span>
+      <div class="tool-grid">
+        <div id="qlist"></div>
+        <div class="verdict">
+          <svg class="mini-face" viewBox="40 20 140 160" id="judgeFace" aria-hidden="true"></svg>
+          <div class="score-big"><span id="score">0</span><span style="font-size:36px">/100</span></div>
+          <div class="meter"><div class="fill" id="fill"></div><div class="lbl" id="lbl">开始答题吧</div></div>
+          <div class="bubble" id="vtext">选一只你感兴趣的公司，诚实地回答左边的问题。答"不确定"的，说明它可能不在你的能力圈里。</div>
+          <ul class="flags" id="flags"></ul>
+          <button class="btn" id="reset">🔄 重新来过</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALC -->
+<section id="calc">
+  <div class="wrap">
+    <div class="chapter"><span class="no">CH.6</span><h2>内在价值计算器</h2><span class="tag">两段式现金流折现</span></div>
+    <p class="lead reveal">巴菲特：内在价值是<b>一家企业在剩余寿命中能产生的现金的折现值</b>。他用的是"所有者盈余"（净利润 + 折旧摊销 − 维持性资本开支）。下面用简化的两段式模型估算，<b>宁要模糊的正确，不要精确的错误</b>。</p>
+    <div class="tool reveal">
+      <span class="pow">CALC!</span>
+      <div class="tool-grid">
+        <div>
+          <div class="fields">
+            <div class="field"><label>当前每股所有者盈余 / 自由现金流（元）</label><input type="number" id="fcf" value="5" step="0.1"><small>可用近 3 年平均值，更稳健</small></div>
+            <div class="field"><label>当前股价（元）</label><input type="number" id="price" value="80" step="0.1"></div>
+            <div class="field"><label>未来 10 年年增长率（%）</label><input type="number" id="g1" value="8" step="0.5"><small>保守一点，别超过历史均值</small></div>
+            <div class="field"><label>10 年后永续增长率（%）</label><input type="number" id="g2" value="3" step="0.5"><small>通常 2%–4%，不要高于折现率</small></div>
+            <div class="field"><label>折现率（%）</label><input type="number" id="r" value="10" step="0.5"><small>你要求的最低回报，巴菲特常用长期国债利率或 10%</small></div>
+            <div class="field"><label>要求的安全边际（%）</label><input type="number" id="mos" value="30" step="5"><small>格雷厄姆建议至少 1/3</small></div>
+          </div>
+        </div>
+        <div>
+          <div class="result-box">
+            <div class="rrow"><span>前 10 年现金流现值</span><b id="pv1">-</b></div>
+            <div class="rrow"><span>终值现值</span><b id="pv2">-</b></div>
+            <div class="rrow"><span>每股内在价值</span><b id="iv" style="color:var(--blue)">-</b></div>
+            <div class="rrow"><span>理想买入价（含安全边际）</span><b id="buy" style="color:var(--green)">-</b></div>
+            <div class="rrow"><span>当前价相对内在价值</span><b id="disc">-</b></div>
+            <div style="text-align:center"><span class="stamp" id="stamp">-</span></div>
+            <div class="bubble" id="calcSay" style="max-width:none;margin:12px 0 0">-</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DONTS -->
+<section id="donts">
+  <div class="wrap">
+    <div class="chapter"><span class="no">CH.7</span><h2>两老的禁忌清单</h2><span class="tag">芒格："告诉我会死在哪"</span></div>
+    <div class="donts">
+      <div class="dont reveal"><h3>💣 加杠杆</h3><p>"聪明人因为杠杆破产"——没有杠杆，你最多变慢；有了杠杆，一次就能出局。</p></div>
+      <div class="dont reveal"><h3>🔮 预测市场</h3><p>"股市预测家存在的唯一价值，是让算命先生显得靠谱。"关注公司，而不是指数。</p></div>
+      <div class="dont reveal"><h3>🐑 跟风从众</h3><p>热门概念、人人都在谈论的股票，往往已经透支了未来多年的回报。</p></div>
+      <div class="dont reveal"><h3>🌀 投资看不懂的东西</h3><p>复杂的金融衍生品被巴菲特称为"大规模杀伤性金融武器"。看不懂就不碰。</p></div>
+      <div class="dont reveal"><h3>🔁 频繁交易</h3><p>每一次交易都在给券商和税务局打工，也给自己创造犯错机会。</p></div>
+      <div class="dont reveal"><h3>🧺 过度分散</h3><p>"分散是对无知的保护。"对真正懂行的人，拥有几十只股票意味着你哪只都不够懂。</p></div>
+      <div class="dont reveal"><h3>💸 只看便宜不看质量</h3><p>平庸公司的便宜往往是"价值陷阱"：时间是好公司的朋友，是烂公司的敌人。</p></div>
+      <div class="dont reveal"><h3>🐍 和不正直的人合作</h3><p>"你无法和坏人做成好生意。"管理层诚信有问题，再便宜也不买。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTES -->
+<section id="quotes">
+  <div class="wrap">
+    <div class="chapter"><span class="no">CH.8</span><h2>金句墙</h2><span class="tag">点一下，换一句</span></div>
+    <div class="qwall reveal">
+      <div class="qtext" id="qtext">"时间是优秀企业的朋友，平庸企业的敌人。"</div>
+      <div class="who" id="qwho">— WARREN BUFFETT</div>
+      <button class="btn" id="nextq">💬 再来一句</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>巴菲特选股漫画馆</b> · 粉丝向学习笔记，整理自伯克希尔致股东信、股东大会问答及《穷查理宝典》等公开资料，引语为中文意译。</p>
+    <p>⚠️ 本站内容仅供学习交流，<b>不构成任何投资建议</b>。投资有风险，决策请独立判断。人物为卡通形象，与本人及伯克希尔·哈撒韦公司无关联。</p>
+  </div>
+</footer>
+
+<script>
+/* ---------- reveal on scroll ---------- */
+const io = 'IntersectionObserver' in window ? new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}) : null;
+document.querySelectorAll('.reveal').forEach(el=> io ? io.observe(el) : el.classList.add('in'));
+
+/* ---------- checklist ---------- */
+const groups = [
+  {t:'🏪 生意 · 能看懂吗', items:[
+    ['circle','我能用三句话讲清它怎么赚钱',  '能力圈：看不懂的不碰',12],
+    ['durable','10 年后人们大概率还需要它的产品', '长坡：需求持久，不易被技术颠覆',8],
+  ]},
+  {t:'🏰 护城河 · 别人抢得走吗', items:[
+    ['moat','有品牌/网络效应/成本优势/转换成本中的至少一种','护城河：竞争优势持久',12],
+    ['pricing','能涨价而不明显丢失客户','定价权：抗通胀的关键',8],
+  ]},
+  {t:'📈 财务 · 是台复利机器吗', items:[
+    ['roe','近 10 年 ROE 大多高于 15%','持续高资本回报',10],
+    ['debt','负债低：有息负债 < 3 年净利润','低杠杆，抗风险',8],
+    ['fcf','自由现金流长期为正，利润是真金白银','利润质量高',8],
+    ['capex','不需要持续大量资本开支来维持竞争力','轻资产，现金能分给股东',6],
+  ]},
+  {t:'🤝 管理层 · 靠得住吗', items:[
+    ['honest','管理层坦诚、言行一致、不画大饼','正直第一',8],
+    ['alloc','资本配置理性：不乱并购，低估时回购，或稳定分红','像主人一样花钱',6],
+  ]},
+  {t:'🛟 价格 · 便宜吗', items:[
+    ['mos','当前价格明显低于我估算的内在价值','安全边际',10],
+    ['opp','比我现有的最佳持仓更有吸引力','机会成本',4],
+  ]},
+];
+const state = {};
+const qlist = document.getElementById('qlist');
+groups.forEach(g=>{
+  const h=document.createElement('div');h.className='group-title';h.textContent=g.t;qlist.appendChild(h);
+  g.items.forEach(([id,q,hint,w])=>{
+    const row=document.createElement('div');row.className='qitem';
+    row.innerHTML=`<div class="qt"><b>${q}</b><small>${hint} · 权重 ${w}</small></div>
+      <div class="yn" data-id="${id}"><button class="y" data-v="y">是</button><button class="u" data-v="u">不确定</button><button class="n" data-v="n">否</button></div>`;
+    qlist.appendChild(row);
+  });
+});
+const allItems = groups.flatMap(g=>g.items);
+qlist.addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  const box=b.parentElement; const id=box.dataset.id;
+  state[id] = state[id]===b.dataset.v ? undefined : b.dataset.v;
+  box.querySelectorAll('button').forEach(x=>x.classList.toggle('on', x.dataset.v===state[id]));
+  updateScore();
+});
+document.getElementById('reset').onclick=()=>{
+  for(const k in state) delete state[k];
+  qlist.querySelectorAll('button').forEach(x=>x.classList.remove('on'));
+  updateScore();
+};
+
+const faces = {
+  happy:`<ellipse cx="110" cy="100" rx="62" ry="68" fill="#ffd9b8" stroke="#141414" stroke-width="5"/><path d="M50 78 Q48 30 100 28 Q160 22 172 70 Q160 52 140 50 Q150 40 128 38 Q110 50 92 42 Q80 56 60 56 Q54 66 50 78Z" fill="#f2f2f2" stroke="#141414" stroke-width="5"/><rect x="62" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/><rect x="116" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/><path d="M104 92 L116 92" stroke="#141414" stroke-width="5"/><path d="M74 100 Q84 88 94 100 M127 100 Q137 88 147 100" stroke="#141414" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M78 136 Q110 178 142 136Z" fill="#fff" stroke="#141414" stroke-width="5" stroke-linejoin="round"/><ellipse cx="68" cy="128" rx="10" ry="7" fill="#ff9e9e"/><ellipse cx="152" cy="128" rx="10" ry="7" fill="#ff9e9e"/>`,
+  meh:`<ellipse cx="110" cy="100" rx="62" ry="68" fill="#ffd9b8" stroke="#141414" stroke-width="5"/><path d="M50 78 Q48 30 100 28 Q160 22 172 70 Q160 52 140 50 Q150 40 128 38 Q110 50 92 42 Q80 56 60 56 Q54 66 50 78Z" fill="#f2f2f2" stroke="#141414" stroke-width="5"/><rect x="62" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/><rect x="116" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/><path d="M104 92 L116 92" stroke="#141414" stroke-width="5"/><circle cx="84" cy="97" r="6" fill="#141414"/><circle cx="137" cy="97" r="6" fill="#141414"/><path d="M86 146 L134 142" stroke="#141414" stroke-width="5" stroke-linecap="round"/><path d="M68 70 Q84 64 98 72" stroke="#141414" stroke-width="6" fill="none"/><path d="M122 66 Q136 60 150 62" stroke="#141414" stroke-width="6" fill="none"/>`,
+  sad:`<ellipse cx="110" cy="100" rx="62" ry="68" fill="#ffd9b8" stroke="#141414" stroke-width="5"/><path d="M50 78 Q48 30 100 28 Q160 22 172 70 Q160 52 140 50 Q150 40 128 38 Q110 50 92 42 Q80 56 60 56 Q54 66 50 78Z" fill="#f2f2f2" stroke="#141414" stroke-width="5"/><rect x="62" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/><rect x="116" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/><path d="M104 92 L116 92" stroke="#141414" stroke-width="5"/><path d="M74 92 L94 102 M74 102 L94 92 M127 92 L147 102 M127 102 L147 92" stroke="#141414" stroke-width="4" stroke-linecap="round"/><path d="M84 154 Q110 132 136 154" stroke="#141414" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M160 70 Q166 82 160 88 Q154 82 160 70Z" fill="#3ec1d3" stroke="#141414" stroke-width="2"/>`,
+  think:`<ellipse cx="110" cy="100" rx="62" ry="68" fill="#ffd9b8" stroke="#141414" stroke-width="5"/><path d="M50 78 Q48 30 100 28 Q160 22 172 70 Q160 52 140 50 Q150 40 128 38 Q110 50 92 42 Q80 56 60 56 Q54 66 50 78Z" fill="#f2f2f2" stroke="#141414" stroke-width="5"/><rect x="62" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/><rect x="116" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/><path d="M104 92 L116 92" stroke="#141414" stroke-width="5"/><circle cx="90" cy="92" r="6" fill="#141414"/><circle cx="143" cy="92" r="6" fill="#141414"/><circle cx="110" cy="146" r="7" fill="#fff" stroke="#141414" stroke-width="4"/>`
+};
+const face = document.getElementById('judgeFace');
+function setFace(k){ face.innerHTML = faces[k]; }
+setFace('think');
+
+function updateScore(){
+  let got=0, answered=0, unsure=0; const flags=[];
+  allItems.forEach(([id,q,hint,w])=>{
+    const v=state[id]; if(!v) return; answered++;
+    if(v==='y') got+=w;
+    else if(v==='u'){ unsure++; }
+    else flags.push(hint.split('：')[0]);
+  });
+  const killer = ['circle','honest','mos'].filter(k=>state[k]==='n');
+  const score = got;
+  document.getElementById('score').textContent = score;
+  document.getElementById('fill').style.width = score+'%';
+  const lbl=document.getElementById('lbl'), vt=document.getElementById('vtext'), fl=document.getElementById('flags');
+  fl.innerHTML = flags.map(f=>`<li>❌ ${f}</li>`).join('') + (unsure?`<li>❓ 有 ${unsure} 项"不确定"——也许超出了能力圈</li>`:'');
+  if(!answered){ lbl.textContent='开始答题吧'; setFace('think'); vt.textContent='选一只你感兴趣的公司，诚实地回答左边的问题。答"不确定"的，说明它可能不在你的能力圈里。'; return; }
+  if(answered < allItems.length){ lbl.textContent=`已答 ${answered}/${allItems.length}`; }
+  let msg, f;
+  if(killer.includes('circle')){ f='sad'; msg='芒格：看不懂的东西，直接扔进"太难"筐。我们有一个筐专门放这些。'; }
+  else if(killer.includes('honest')){ f='sad'; msg='巴菲特：你无法和坏人做成一笔好生意。管理层不正直？下一个！'; }
+  else if(score>=85){ f='happy'; msg = killer.includes('mos') ? '巴菲特：这是一家伟大的公司！但价格还不够好——把它放进心愿清单，等市场先生犯糊涂的那天。' : '巴菲特：这看起来像一个"挥棒的好球"！再确认一遍，然后——耐心持有。'; }
+  else if(score>=65){ f='meh'; msg='芒格：还不错，但"还不错"的机会到处都是。它比你手里最好的那只更好吗？'; }
+  else if(score>=40){ f='meh'; msg='巴菲特：投资不需要每个球都挥棒。这一球，我选择站着看。'; }
+  else { f='sad'; msg='芒格：如果我知道会死在哪里，我就不去那儿。这只股票，看起来就是那儿。'; }
+  if(answered===allItems.length) lbl.textContent = score>=85?'优秀！':score>=65?'还行':score>=40?'观望':'快跑';
+  setFace(f); vt.textContent=msg;
+}
+
+/* ---------- calculator ---------- */
+const $ = id=>document.getElementById(id);
+const fmt = n=> isFinite(n) ? n.toLocaleString('zh-CN',{maximumFractionDigits:2,minimumFractionDigits:2}) : '-';
+function calc(){
+  const fcf=+$('fcf').value, price=+$('price').value, g1=+$('g1').value/100, g2=+$('g2').value/100, r=+$('r').value/100, mos=+$('mos').value/100;
+  const say=$('calcSay'), stamp=$('stamp');
+  if(!(fcf>0) || !(r>0)){ ['pv1','pv2','iv','buy','disc'].forEach(k=>$(k).textContent='-'); stamp.textContent='?'; stamp.style.color='#888'; say.textContent='芒格：现金流是负的？那可不是我们喜欢的生意。请输入正的每股现金流和折现率。'; return; }
+  if(g2>=r){ ['pv1','pv2','iv','buy','disc'].forEach(k=>$(k).textContent='-'); stamp.textContent='?'; stamp.style.color='#888'; say.textContent='巴菲特：永续增长率必须低于折现率，否则估值会变成无穷大——没有公司能永远跑赢经济。'; return; }
+  let pv1=0, cf=fcf;
+  for(let t=1;t<=10;t++){ cf*=1+g1; pv1+=cf/Math.pow(1+r,t); }
+  const tv = cf*(1+g2)/(r-g2); const pv2 = tv/Math.pow(1+r,10);
+  const iv = pv1+pv2, buy = iv*(1-mos), d = price/iv - 1;
+  $('pv1').textContent=fmt(pv1); $('pv2').textContent=fmt(pv2); $('iv').textContent='¥'+fmt(iv); $('buy').textContent='¥'+fmt(buy);
+  $('disc').textContent = price>0 ? (d>0?'高估 ':'低估 ')+Math.abs(d*100).toFixed(1)+'%' : '-';
+  const share = pv2/iv;
+  let note = share>0.6 ? ` 注意：${(share*100).toFixed(0)}% 的价值来自 10 年以后，假设稍有偏差，结果就会差很多。` : '';
+  if(!(price>0)){ stamp.textContent='?'; stamp.style.color='#888'; say.textContent='输入股价，看看市场先生今天开价多少。'; return; }
+  if(price<=buy){ stamp.textContent='可以考虑'; stamp.style.color='var(--green)'; say.textContent='巴菲特：价格低于带安全边际的买入价——前提是你对增长率的假设是保守的。'+note; }
+  else if(price<=iv){ stamp.textContent='合理 · 观望'; stamp.style.color='var(--orange)'; say.textContent='芒格：价格合理，但安全边际不够。若公司足够伟大，合理价格也可以接受；否则请耐心等待。'+note; }
+  else { stamp.textContent='太贵了'; stamp.style.color='var(--red)'; say.textContent='巴菲特：价格是你付出的，价值是你得到的。现在付出的明显比得到的多。'+note; }
+}
+['fcf','price','g1','g2','r','mos'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+
+/* ---------- quotes ---------- */
+const quotes = [
+  ['时间是优秀企业的朋友，平庸企业的敌人。','WARREN BUFFETT'],
+  ['以合理的价格买入一家伟大的公司，远胜于以伟大的价格买入一家平庸的公司。','WARREN BUFFETT'],
+  ['只有当潮水退去，你才知道谁在裸泳。','WARREN BUFFETT'],
+  ['风险来自于你不知道自己在做什么。','WARREN BUFFETT'],
+  ['股市是把钱从急躁的人转移到耐心的人手中的工具。','WARREN BUFFETT'],
+  ['人生就像滚雪球，重要的是找到湿的雪和很长的坡。','WARREN BUFFETT'],
+  ['投资很简单，但并不容易。','WARREN BUFFETT'],
+  ['宁愿模糊的正确，也不要精确的错误。','WARREN BUFFETT'],
+  ['反过来想，总是反过来想。','CHARLIE MUNGER'],
+  ['我只想知道我会死在哪里，这样我就永远不去那儿。','CHARLIE MUNGER'],
+  ['要得到你想要的东西，最可靠的办法是让自己配得上它。','CHARLIE MUNGER'],
+  ['赚大钱靠的不是买卖，而是等待。','CHARLIE MUNGER'],
+  ['如果你不能找到比你持有的更好的机会，就别动。','CHARLIE MUNGER'],
+  ['我这辈子遇到的聪明人，没有一个不是每天阅读的。','CHARLIE MUNGER'],
+  ['承认自己的无知，是智慧的开端。','CHARLIE MUNGER'],
+  ['我没什么要补充的。','CHARLIE MUNGER'],
+];
+let qi=0;
+document.getElementById('nextq').onclick=()=>{
+  let n; do{ n=Math.floor(Math.random()*quotes.length) }while(n===qi); qi=n;
+  const el=document.getElementById('qtext');
+  el.animate([{transform:'scale(.6) rotate(-4deg)',opacity:0},{transform:'scale(1.08)',opacity:1},{transform:'scale(1)'}],{duration:420,easing:'ease-out'});
+  el.textContent='"'+quotes[n][0]+'"'; document.getElementById('qwho').textContent='— '+quotes[n][1];
+};
+</script>
+</body>
+</html>
