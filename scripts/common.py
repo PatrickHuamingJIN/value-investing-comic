@@ -115,7 +115,7 @@ def last_closes(tickers):
     for attempt in range(3):
         try:
             df = yf.download(sorted(set(tickers)), period="7d", progress=False,
-                             auto_adjust=False, group_by="column", threads=True)
+                             auto_adjust=False, group_by="column", threads=False)
             closes = df["Close"]
             if hasattr(closes, "columns"):
                 for t in closes.columns:
