@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老巴 In Action</title>
+<meta name="description" content="按巴菲特一生 20 个打孔卡标准，每周自动筛选美股、港股、A 股与欧股，每天跟踪打孔卡市值。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141414;--paper:#fffdf4;--yellow:#ffd23f;--red:#ee4035;--blue:#2e86de;--cyan:#3ec1d3;--green:#2a9d5c;--orange:#ff9f1c;--muted:#666;--shadow:6px 6px 0 var(--ink)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:"Noto Sans SC",system-ui,sans-serif;line-height:1.6;background-color:#ffe9a8;
+  background-image:radial-gradient(rgba(46,134,222,.16) 1.6px,transparent 1.8px);background-size:14px 14px;overflow-x:hidden}
+h1,h2,h3{font-family:"ZCOOL KuaiLe",sans-serif;font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+nav{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:4px solid var(--yellow)}
+nav .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+nav .logo{font-family:"Bangers";color:var(--yellow);font-size:22px;margin-right:10px;white-space:nowrap;text-decoration:none}
+nav a{color:#fff;text-decoration:none;font-family:"ZCOOL KuaiLe";font-size:16px;padding:4px 12px;border-radius:20px;white-space:nowrap;border:2px solid transparent}
+nav a:hover,nav a.on{border-color:var(--yellow);color:var(--yellow)}
+section{padding:28px 0}
+.chapter{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.chapter .no{font-family:"Bangers";font-size:26px;background:var(--ink);color:var(--yellow);padding:4px 14px;transform:rotate(-4deg)}
+.chapter h2{margin:0;font-size:clamp(28px,5vw,44px);color:#fff;-webkit-text-stroke:2px var(--ink);paint-order:stroke fill;text-shadow:4px 4px 0 var(--ink)}
+.chapter .tag{font-family:"ZCOOL KuaiLe";background:#fff;border:3px solid var(--ink);padding:2px 12px;font-size:15px}
+.box{background:var(--paper);border:4px solid var(--ink);box-shadow:var(--shadow);padding:18px}
+
+/* hero */
+.hero{padding:30px 0 10px}
+.hero .box{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;background:#fff}
+.hero h1{margin:0;font-size:clamp(40px,8vw,80px);line-height:1;color:var(--yellow);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:6px 6px 0 var(--ink)}
+.hero h1 .en{font-family:"Bangers";letter-spacing:2px}
+.bubble{position:relative;background:#fff;border:3px solid var(--ink);border-radius:20px;padding:10px 14px;font-family:"ZCOOL KuaiLe";font-size:18px;box-shadow:4px 4px 0 var(--ink);margin-top:14px;display:inline-block}
+.hero svg{width:150px;height:auto}
+@media (max-width:640px){.hero .box{grid-template-columns:1fr;text-align:center}.hero svg{margin:0 auto;width:120px}}
+
+/* punch card */
+.card{background:#f3e3b5;border:5px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:18px;position:relative}
+.card:before{content:"";position:absolute;top:-5px;right:-5px;width:46px;height:46px;background:#ffe9a8;border-left:5px solid var(--ink);border-bottom:5px solid var(--ink);clip-path:polygon(0 0,100% 100%,0 100%)}
+.card-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:10px;border-bottom:3px dashed var(--ink);padding-bottom:10px;margin-bottom:14px}
+.card-head .title{font-family:"Bangers";font-size:30px;letter-spacing:2px}
+.card-head .title small{font-family:"ZCOOL KuaiLe";font-size:16px;letter-spacing:0;margin-left:8px}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:#fff;border:3px solid var(--ink);padding:4px 12px;text-align:center;min-width:110px}
+.stat b{display:block;font-family:"Bangers";font-size:26px;letter-spacing:1px;line-height:1.1}
+.stat span{font-size:12px;color:var(--muted)}
+.holes{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+@media (max-width:760px){.holes{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:480px){.holes{grid-template-columns:repeat(2,1fr)}}
+.hole{aspect-ratio:1/1;border:3px dashed #9a8a5e;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:12px;color:#9a8a5e;background:#efdca6;padding:8px;position:relative}
+.hole.on{border:4px solid var(--ink);background:radial-gradient(circle at 35% 30%,#3a3a3a,#141414 70%);color:#fff;box-shadow:inset 4px 4px 0 rgba(0,0,0,.5)}
+.hole.on .nm{font-family:"ZCOOL KuaiLe";font-size:clamp(13px,1.7vw,17px);line-height:1.2}
+.hole.on .rt{font-family:"Bangers";font-size:clamp(16px,2.2vw,22px);letter-spacing:1px}
+.hole.on .dt{font-size:10px;color:#bbb}
+.up{color:#4ade80}.down{color:#ff6b6b}
+.hole .num{position:absolute;top:2px;left:50%;transform:translateX(-50%);font-family:"Bangers";font-size:12px;color:#9a8a5e}
+.hole.on .num{color:var(--yellow)}
+
+/* chart */
+.chart{width:100%;height:220px;display:block}
+.legend{display:flex;gap:16px;font-size:13px;margin-top:6px;flex-wrap:wrap}
+.legend i{display:inline-block;width:18px;height:4px;vertical-align:middle;margin-right:4px}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;border:4px solid var(--ink);box-shadow:var(--shadow);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:860px}
+th{background:var(--ink);color:var(--yellow);font-family:"ZCOOL KuaiLe";font-weight:400;padding:8px 8px;text-align:left;white-space:nowrap;position:sticky;top:0}
+td{padding:7px 8px;border-bottom:1px solid #e3dccb;white-space:nowrap}
+tr:nth-child(even) td{background:#fffaf0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.mkt{display:inline-block;font-size:11px;border:2px solid var(--ink);padding:0 5px;font-weight:700;margin-right:4px}
+.mkt.US{background:#cfe6ff}.mkt.HK{background:#ffd6d6}.mkt.A{background:#ffe7a8}.mkt.EU{background:#d6f5df}
+.pass{color:var(--green);font-weight:700}.fail{color:var(--red);font-weight:700}
+.dist{display:flex;align-items:center;gap:6px;min-width:170px}
+.dist .bar{flex:1;height:12px;border:2px solid var(--ink);background:#eee;position:relative;overflow:hidden}
+.dist .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--orange)}
+.dist b{font-family:"Bangers";font-size:17px;letter-spacing:.5px;min-width:52px;text-align:right}
+.moat{color:var(--muted);font-size:12px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.filters button{font-family:"ZCOOL KuaiLe";font-size:15px;border:3px solid var(--ink);background:#fff;padding:3px 12px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.filters button.on{background:var(--yellow)}
+details{margin-top:14px}
+summary{cursor:pointer;font-family:"ZCOOL KuaiLe";font-size:18px;background:#fff;border:3px solid var(--ink);padding:6px 12px;box-shadow:3px 3px 0 var(--ink);display:inline-block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:#fff;border:2px solid var(--ink);padding:4px 10px;font-size:13px}
+.chip small{color:var(--muted)}
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.rule{background:#fff;border:3px solid var(--ink);padding:12px;box-shadow:4px 4px 0 var(--ink);font-size:14px}
+.rule b{font-family:"ZCOOL KuaiLe";font-size:18px;display:block;font-weight:400}
+.empty{padding:20px;text-align:center;font-family:"ZCOOL KuaiLe";font-size:18px}
+footer{background:var(--ink);color:#ddd;padding:24px 0;margin-top:30px;font-size:13px;text-align:center}
+footer b{color:var(--yellow)}
+.muted{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html">BUFFETT ✦ MUNGER</a>
+    <a href="index.html">漫画原则</a>
+    <a href="in-action.html" class="on">老巴 In Action</a>
+    <a href="#card">打孔卡</a>
+    <a href="#candidates">候选表</a>
+    <a href="#rules">筛选规则</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="box">
+      <svg viewBox="40 20 140 170" aria-label="卡通巴菲特举着打孔卡">
+        <ellipse cx="110" cy="100" rx="62" ry="68" fill="#ffd9b8" stroke="#141414" stroke-width="5"/>
+        <path d="M50 78 Q48 30 100 28 Q160 22 172 70 Q160 52 140 50 Q150 40 128 38 Q110 50 92 42 Q80 56 60 56 Q54 66 50 78Z" fill="#f2f2f2" stroke="#141414" stroke-width="5"/>
+        <rect x="62" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/>
+        <rect x="116" y="80" width="42" height="32" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/>
+        <path d="M104 92 L116 92" stroke="#141414" stroke-width="5"/>
+        <circle cx="84" cy="97" r="6" fill="#141414"/><circle cx="137" cy="97" r="6" fill="#141414"/>
+        <path d="M80 138 Q110 166 140 138" stroke="#141414" stroke-width="5" fill="#fff"/>
+        <g transform="translate(118 132) rotate(-12)">
+          <rect width="58" height="40" fill="#f3e3b5" stroke="#141414" stroke-width="4"/>
+          <circle cx="12" cy="12" r="4" fill="#141414"/><circle cx="26" cy="12" r="4" fill="#141414"/>
+          <circle cx="40" cy="12" r="3" fill="none" stroke="#9a8a5e" stroke-width="2"/>
+          <circle cx="12" cy="27" r="3" fill="none" stroke="#9a8a5e" stroke-width="2"/>
+          <circle cx="26" cy="27" r="3" fill="none" stroke="#9a8a5e" stroke-width="2"/>
+          <circle cx="40" cy="27" r="3" fill="none" stroke="#9a8a5e" stroke-width="2"/>
+        </g>
+      </svg>
+      <div>
+        <h1>老巴 <span class="en">IN ACTION</span></h1>
+        <div class="bubble">"一生只有 20 个孔。每打一个，都得是好球。"</div>
+        <p class="muted" style="margin:12px 0 0">每周一自动体检美股、港股、A 股和欧股约 240 家优质公司，只有<b>伟大公司 + 安全边际 ≥ 30%</b> 才能打孔。每个孔投入 100 万美元、永不卖出，每天跟踪市值。</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="card">
+  <div class="wrap">
+    <div class="chapter"><span class="no">PUNCH CARD</span><h2>老巴的打孔卡</h2><span class="tag" id="cardTag">加载中…</span></div>
+    <div class="card">
+      <div class="card-head">
+        <div class="title">WARREN'S CARD <small>一生 20 孔 · 每孔 $1,000,000</small></div>
+        <div class="stats">
+          <div class="stat"><b id="sHoles">-</b><span>已打孔</span></div>
+          <div class="stat"><b id="sInv">-</b><span>累计投入</span></div>
+          <div class="stat"><b id="sVal">-</b><span>当前市值</span></div>
+          <div class="stat"><b id="sRet">-</b><span>总收益</span></div>
+        </div>
+      </div>
+      <div class="holes" id="holes"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="chapter"><span class="no">TRACK</span><h2>市值走势</h2><span class="tag">每天刷新</span></div>
+    <div class="box">
+      <svg class="chart" id="chart" viewBox="0 0 800 220" preserveAspectRatio="none" role="img" aria-label="打孔卡市值走势"></svg>
+      <div class="legend"><span><i style="background:var(--blue)"></i>打孔卡市值</span><span><i style="background:#999"></i>累计投入</span><span class="muted" id="chartNote"></span></div>
+    </div>
+    <div class="tbl-wrap" style="margin-top:20px">
+      <table>
+        <thead><tr><th>#</th><th>公司</th><th>打孔日</th><th class="num">打孔价</th><th class="num">最新价</th><th class="num">打孔时安全边际</th><th class="num">市值 (USD)</th><th class="num">收益</th></tr></thead>
+        <tbody id="holdBody"><tr><td colspan="8" class="empty">加载中…</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="candidates">
+  <div class="wrap">
+    <div class="chapter"><span class="no">WATCH LIST</span><h2>打孔卡候选表</h2><span class="tag">伟大公司 · 只差价格</span></div>
+    <p class="muted" style="margin-top:-6px">下表公司已通过全部"伟大公司"体检（能力圈、ROIC、毛利率、负债、现金流），按离打孔卡的距离排序。<b>距离</b> = 股价还需下跌多少，才能获得 30% 安全边际。</p>
+    <div class="filters" id="filters"></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>公司</th><th>护城河</th><th class="num">平均 ROIC</th><th class="num">毛利率</th><th class="num">净负债/EBITDA</th><th class="num">FCF 收益率</th><th class="num">假设增长</th><th class="num">安全边际</th><th>离打孔卡</th></tr></thead>
+        <tbody id="candBody"><tr><td colspan="9" class="empty">加载中…</td></tr></tbody>
+      </table>
+    </div>
+    <details>
+      <summary>🩺 未通过体检的公司（<span id="failN">0</span>）</summary>
+      <div class="tbl-wrap" style="margin-top:12px">
+        <table><thead><tr><th>公司</th><th class="num">平均 ROIC</th><th class="num">毛利率</th><th class="num">净负债/EBITDA</th><th>没过的关</th></tr></thead><tbody id="failBody"></tbody></table>
+      </div>
+    </details>
+    <details>
+      <summary>🗑️ 芒格的"太难"筐 &amp; 排除（<span id="hardN">0</span>）</summary>
+      <div class="chips" id="hardChips"></div>
+    </details>
+  </div>
+</section>
+
+<section id="rules">
+  <div class="wrap">
+    <div class="chapter"><span class="no">RULES</span><h2>打孔规则</h2><span class="tag">全部自动执行</span></div>
+    <div class="rules">
+      <div class="rule"><b>① 能力圈</b>人工判断：技术迭代快、强周期、大宗商品、制药专利、博彩、AI 颠覆风险大的公司进"太难"筐；银行和保险自动排除。</div>
+      <div class="rule"><b>② 高资本回报</b>近 4 年平均 ROIC ≥ 15%，且任何一年不低于 10%。</div>
+      <div class="rule"><b>③ 定价权</b>毛利率 ≥ 35%（无毛利数据时，营业利润率 ≥ 15%）。</div>
+      <div class="rule"><b>④ 低负债</b>净负债 / EBITDA ≤ 2.5 倍。</div>
+      <div class="rule"><b>⑤ 真金白银</b>近 4 年自由现金流每年都为正。</div>
+      <div class="rule"><b>⑥ 安全边际 ≥ 30%</b>两段式现金流折现：折现率 10%、永续增长 2.5%；10 年增长率取"分析师预期"和"历史营收增速"中较低者，上限 10%。</div>
+      <div class="rule"><b>⑦ 打孔即永久</b>每孔投入 100 万美元（按当日汇率），永不卖出；20 个孔用完即止。</div>
+      <div class="rule"><b>⑧ 节奏</b>每周一（北京时间）自动筛选并打孔；每天收盘后刷新市值与候选价格。</div>
+    </div>
+    <p class="muted" id="stamp" style="margin-top:16px"></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>老巴 In Action</b> 是基于公开数据（Yahoo Finance）的自动化模拟，用于学习巴菲特与芒格的投资方法。数据可能有误差或延迟。</p>
+    <p>⚠️ 本页<b>不构成任何投资建议</b>。模拟组合不代表真实交易，"打孔"只是规则的机械执行，护城河判断有很强的主观性。投资有风险，决策请独立判断。</p>
+  </div>
+</footer>
+
+<script>
+const MK={US:'美股',HK:'港股',A:'A股',EU:'欧股'};
+const pct=(x,d=0)=>x==null?'–':(x*100).toFixed(d)+'%';
+const usd=x=>x==null?'–':'$'+(x>=1e9?(x/1e9).toFixed(2)+'B':x>=1e6?(x/1e6).toFixed(2)+'M':Math.round(x).toLocaleString());
+const num=(x,d=1)=>x==null?'–':x.toFixed(d);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const mkt=m=>`<span class="mkt ${m}">${MK[m]||m}</span>`;
+const fmtDate=s=>s?new Date(s).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false}):'–';
+
+async function getJSON(u){const r=await fetch(u+'?t='+Date.now());if(!r.ok)throw new Error(u);return r.json();}
+
+function renderCard(pf){
+  const holes=pf.holes||[];
+  document.getElementById('sHoles').textContent=holes.length+'/20';
+  document.getElementById('sInv').textContent=usd(pf.invested||0);
+  document.getElementById('sVal').textContent=usd(pf.value||0);
+  const ret=pf.invested?pf.value/pf.invested-1:null;
+  const r=document.getElementById('sRet');r.textContent=ret==null?'–':(ret>=0?'+':'')+pct(ret,1);r.className=ret==null?'':ret>=0?'pass':'fail';
+  document.getElementById('cardTag').textContent=holes.length?`已用 ${holes.length} 孔 · 剩 ${20-holes.length} 孔`:'还没有好球，耐心等待';
+  let h='';
+  for(let i=0;i<20;i++){
+    const x=holes[i];
+    if(x){const rr=x.value/1e6-1;
+      h+=`<div class="hole on" title="${esc(x.n)} · ${esc(x.moat)}"><span class="num">${i+1}</span><div><div class="nm">${esc(x.n)}</div><div class="rt ${rr>=0?'up':'down'}">${rr>=0?'+':''}${pct(rr,1)}</div><div class="dt">${esc(x.date)}</div></div></div>`;
+    }else h+=`<div class="hole"><span class="num">${i+1}</span>等待<br>好球</div>`;
+  }
+  document.getElementById('holes').innerHTML=h;
+  document.getElementById('holdBody').innerHTML=holes.length?holes.map((x,i)=>{const rr=x.value/1e6-1;return `<tr><td>${i+1}</td><td>${mkt(x.m)}<b>${esc(x.n)}</b> <span class="moat">${esc(x.t)}</span></td><td>${esc(x.date)}</td><td class="num">${num(x.price,2)} ${esc(x.ccy)}</td><td class="num">${num(x.last??x.price,2)}</td><td class="num">${pct(x.mos_at_entry)}</td><td class="num">${usd(x.value)}</td><td class="num ${rr>=0?'pass':'fail'}">${rr>=0?'+':''}${pct(rr,1)}</td></tr>`}).join(''):'<tr><td colspan="8" class="empty">打孔卡还是空的——巴菲特说：不挥棒也不会出局。</td></tr>';
+  renderChart(pf.history||[]);
+}
+
+function renderChart(hist){
+  const svg=document.getElementById('chart');
+  if(hist.length<1){svg.innerHTML='<text x="400" y="110" text-anchor="middle" font-size="16" fill="#888">暂无数据</text>';return;}
+  const W=800,H=220,P=34;
+  const vals=hist.flatMap(h=>[h.v,h.inv]);let lo=Math.min(...vals),hi=Math.max(...vals);
+  if(hi===lo){hi*=1.05;lo*=0.95;} const pad=(hi-lo)*.15;lo-=pad;hi+=pad;
+  const n=hist.length,x=i=>P+(n===1?(W-2*P)/2:i*(W-2*P)/(n-1)),y=v=>H-P+((lo-v)/(hi-lo))*(H-2*P);
+  const line=k=>hist.map((h,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(h[k]).toFixed(1)).join(' ');
+  let g='';for(let k=0;k<=3;k++){const v=lo+(hi-lo)*k/3;g+=`<line x1="${P}" x2="${W-P}" y1="${y(v)}" y2="${y(v)}" stroke="#ddd"/><text x="4" y="${y(v)+4}" font-size="11" fill="#888">${usd(v)}</text>`;}
+  const pts=n===1?`<circle cx="${x(0)}" cy="${y(hist[0].v)}" r="5" fill="#2e86de"/>`:'';
+  svg.innerHTML=g+`<path d="${line('inv')}" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="6 4" vector-effect="non-scaling-stroke"/><path d="${line('v')}" fill="none" stroke="#2e86de" stroke-width="3" vector-effect="non-scaling-stroke"/>`+pts+
+    `<text x="${P}" y="${H-8}" font-size="11" fill="#888">${hist[0].d}</text><text x="${W-P}" y="${H-8}" font-size="11" fill="#888" text-anchor="end">${hist[n-1].d}</text>`;
+  document.getElementById('chartNote').textContent=`共 ${n} 个交易日记录`;
+}
+
+let ALL=[],F='ALL',HELD=new Set();
+function renderTables(sc){
+  ALL=sc.stocks||[];
+  const cands=ALL.filter(s=>s.status==='candidate'||s.status==='punch').map(s=>({...s,mosL:s.live_mos??s.mos,distL:s.status==='punch'?0:(s.live_distance??s.distance)}));
+  const f=document.getElementById('filters');
+  f.innerHTML=['ALL','US','HK','A','EU'].map(k=>`<button data-k="${k}" class="${k===F?'on':''}">${k==='ALL'?'全部':MK[k]} (${k==='ALL'?cands.length:cands.filter(c=>c.m===k).length})</button>`).join('');
+  f.onclick=e=>{const b=e.target.closest('button');if(!b)return;F=b.dataset.k;renderTables(sc);};
+  const rows=cands.filter(c=>F==='ALL'||c.m===F).sort((a,b)=>(a.distL??9)-(b.distL??9));
+  document.getElementById('candBody').innerHTML=rows.length?rows.map(s=>{
+    const d=s.distL;const dTxt=HELD.has(s.t)?'<b class="pass">✅ 已打孔</b>':d===0?'<b class="pass">已达标</b>':d==null?'–':`<b>-${pct(d)}</b>`;
+    return `<tr><td>${mkt(s.m)}<b>${esc(s.n)}</b> <span class="moat">${esc(s.t)}</span>${s.note?`<br><span class="fail" style="font-size:12px">${esc(s.note)}</span>`:''}</td><td class="moat">${esc(s.moat)}</td><td class="num">${pct(s.roic_avg)}</td><td class="num">${s.gm==null?'–':pct(s.gm)}</td><td class="num">${s.nd_ebitda==null?'–':s.nd_ebitda<0?'净现金':num(s.nd_ebitda)}</td><td class="num">${pct(s.fcf_yield,1)}</td><td class="num">${pct(s.g,1)}</td><td class="num ${s.mosL>=0.3?'pass':s.mosL<0?'fail':''}">${pct(s.mosL)}</td><td><div class="dist"><div class="bar"><i style="width:${Math.min(100,(d||0)*100)}%;${d===0?'background:var(--green);width:100%':''}"></i></div>${dTxt}</div></td></tr>`}).join(''):'<tr><td colspan="9" class="empty">该市场暂无候选</td></tr>';
+  const fails=ALL.filter(s=>s.status==='fail').sort((a,b)=>(b.roic_avg||0)-(a.roic_avg||0));
+  document.getElementById('failN').textContent=fails.length;
+  document.getElementById('failBody').innerHTML=fails.map(s=>`<tr><td>${mkt(s.m)}<b>${esc(s.n)}</b> <span class="moat">${esc(s.t)}</span></td><td class="num">${pct(s.roic_avg)}</td><td class="num">${s.gm==null?'–':pct(s.gm)}</td><td class="num">${s.nd_ebitda==null?'–':s.nd_ebitda<0?'净现金':num(s.nd_ebitda)}</td><td class="fail" style="white-space:normal">${esc((s.fails||[]).join('；'))}</td></tr>`).join('');
+  const hard=ALL.filter(s=>['hard','excluded','nodata'].includes(s.status));
+  document.getElementById('hardN').textContent=hard.length;
+  document.getElementById('hardChips').innerHTML=hard.map(s=>`<span class="chip">${mkt(s.m)}<b>${esc(s.n)}</b> <small>${esc(s.reason)}</small></span>`).join('');
+  document.getElementById('stamp').innerHTML=`最近一次每周筛选：${fmtDate(sc.updated)}（北京时间） · 最近一次价格刷新：${fmtDate(sc.refreshed)} · 股票池 ${ALL.length} 家`;
+}
+
+Promise.all([getJSON('data/portfolio.json'),getJSON('data/screen.json')]).then(([pf,sc])=>{HELD=new Set((pf.holes||[]).map(h=>h.t));renderCard(pf);renderTables(sc);})
+.catch(()=>{document.getElementById('holes').innerHTML='<div class="empty" style="grid-column:1/-1">数据加载失败，请稍后刷新。</div>';});
+</script>
+</body>
+</html>
