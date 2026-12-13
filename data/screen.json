@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:34:16Z",
+ "updated": "2026-12-13T23:02:55Z",
  "rules": {
   "discount_rate": 0.1,
   "terminal_growth": 0.025,
@@ -564,11 +564,11 @@
    "nd_ebitda": 2.458032,
    "fcf_yield": 0.038473,
    "fcf_all_pos": true,
-   "g": 0.0887,
-   "g_est": 0.0887,
+   "g": 0.0875,
+   "g_est": 0.0875,
    "rev_cagr": 0.094671,
-   "iv_usd": 84302409147.57959,
-   "mos": -0.193523,
+   "iv_usd": 83561432589.60277,
+   "mos": -0.204107,
    "fails": [
     "平均 ROIC 7% < 15%"
    ],
@@ -597,11 +597,11 @@
    "nd_ebitda": -11.389624,
    "fcf_yield": 0.037238,
    "fcf_all_pos": true,
-   "g": 0.0672,
-   "g_est": 0.0672,
+   "g": 0.0668,
+   "g_est": 0.0668,
    "rev_cagr": 0.085743,
-   "iv_usd": 77981448474.92786,
-   "mos": -0.444148,
+   "iv_usd": 77752948779.1768,
+   "mos": -0.448392,
    "fails": [
     "平均 ROIC 11% < 15%"
    ],
@@ -631,7 +631,7 @@
    "fcf_yield": 0.032193,
    "fcf_all_pos": true,
    "g": 0.099022,
-   "g_est": 0.1462,
+   "g_est": 0.1443,
    "rev_cagr": 0.099022,
    "iv_usd": 46735207248.11647,
    "mos": -0.322001,
@@ -2191,8 +2191,8 @@
    "industry": "Internet Content & Information",
    "price": 347.2,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 399284777593.6875,
+   "fx": 0.127717,
+   "mcap_usd": 399294980144.1211,
    "roic_avg": 0.152619,
    "roic_min": 0.109526,
    "roic_hist": [
@@ -2204,19 +2204,19 @@
    "gm": 0.562134,
    "om": 0.386696,
    "nd_ebitda": -1.240006,
-   "fcf_yield": 0.07134,
+   "fcf_yield": 0.07138,
    "fcf_all_pos": true,
    "g": 0.001,
    "g_est": 0.001,
    "rev_cagr": 0.106743,
-   "iv_usd": 327454095448.2281,
-   "mos": -0.219361,
+   "iv_usd": 327645512965.00507,
+   "mos": -0.21868,
    "fails": [],
    "status": "candidate",
-   "distance": 0.425929,
+   "distance": 0.425608,
    "live_price": 347.200012,
-   "live_mos": -0.219361,
-   "live_distance": 0.425929
+   "live_mos": -0.21868,
+   "live_distance": 0.425608
   },
   {
    "t": "9988.HK",
@@ -2258,8 +2258,8 @@
    "industry": "Financial Data & Stock Exchanges",
    "price": 357.0,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 57630591397.828125,
+   "fx": 0.127717,
+   "mcap_usd": 57632063978.42285,
    "roic_avg": 0.324937,
    "roic_min": 0.244061,
    "roic_hist": [
@@ -2276,7 +2276,7 @@
    "g": 0.0077,
    "g_est": 0.0077,
    "rev_cagr": 0.119277,
-   "iv_usd": 27838456673.28765,
+   "iv_usd": 27839168003.33112,
    "mos": -1.070179,
    "fails": [],
    "status": "candidate",
@@ -2302,8 +2302,8 @@
    "industry": "Leisure",
    "price": 82.4,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 29155704157.089844,
+   "fx": 0.127717,
+   "mcap_usd": 29156449145.526123,
    "roic_avg": 0.188856,
    "roic_min": 0.178393,
    "roic_hist": [
@@ -2315,18 +2315,18 @@
    "gm": 0.619978,
    "om": 0.277727,
    "nd_ebitda": -0.230969,
-   "fcf_yield": 0.093912,
+   "fcf_yield": 0.093965,
    "fcf_all_pos": true,
    "g": 0.0885,
    "g_est": 0.0885,
    "rev_cagr": 0.143492,
-   "iv_usd": 59542163191.50231,
-   "mos": 0.510335,
+   "iv_usd": 59576969331.29435,
+   "mos": 0.510609,
    "fails": [],
    "status": "punch",
    "distance": 0.0,
    "live_price": 82.400002,
-   "live_mos": 0.510335,
+   "live_mos": 0.510609,
    "live_distance": 0.0
   },
   {
@@ -2337,8 +2337,8 @@
    "industry": "Leisure",
    "price": 13.44,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 4361413926.700195,
+   "fx": 0.127717,
+   "mcap_usd": 4361525369.830627,
    "roic_avg": 0.133744,
    "roic_min": 0.10953,
    "roic_hist": [
@@ -2350,13 +2350,13 @@
    "gm": 0.489514,
    "om": 0.145889,
    "nd_ebitda": -2.665737,
-   "fcf_yield": 0.122443,
+   "fcf_yield": 0.122512,
    "fcf_all_pos": true,
    "g": 0.046801,
    "g_est": 0.1657,
    "rev_cagr": 0.046801,
-   "iv_usd": 8552881470.461644,
-   "mos": 0.490065,
+   "iv_usd": 8557881167.686754,
+   "mos": 0.49035,
    "fails": [
     "平均 ROIC 13% < 15%"
    ],
@@ -2370,8 +2370,8 @@
    "industry": "Beverages - Brewers",
    "price": 23.24,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 9628423620.66211,
+   "fx": 0.127717,
+   "mcap_usd": 9628669646.764526,
    "roic_avg": 0.140545,
    "roic_min": 0.113112,
    "roic_hist": [
@@ -2383,13 +2383,13 @@
    "gm": 0.430696,
    "om": 0.14124,
    "nd_ebitda": -0.897467,
-   "fcf_yield": 0.082886,
+   "fcf_yield": 0.082932,
    "fcf_all_pos": true,
    "g": 0.025095,
    "g_est": 0.0712,
    "rev_cagr": 0.025095,
-   "iv_usd": 10914347563.94354,
-   "mos": 0.11782,
+   "iv_usd": 10920727686.64462,
+   "mos": 0.118312,
    "fails": [
     "平均 ROIC 14% < 15%"
    ],
@@ -2403,8 +2403,8 @@
    "industry": "Beverages - Brewers",
    "price": 43.68,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 7610222446.681641,
+   "fx": 0.127717,
+   "mcap_usd": 7610416903.577271,
    "roic_avg": 0.154156,
    "roic_min": 0.14842,
    "roic_hist": [
@@ -2416,19 +2416,19 @@
    "gm": 0.418444,
    "om": 0.194088,
    "nd_ebitda": -2.577167,
-   "fcf_yield": 0.046042,
+   "fcf_yield": 0.046068,
    "fcf_all_pos": true,
    "g": 0.003119,
    "g_est": 0.0233,
    "rev_cagr": 0.003119,
-   "iv_usd": 4089638729.323007,
-   "mos": -0.860854,
+   "iv_usd": 4092029380.412621,
+   "mos": -0.859815,
    "fails": [],
    "status": "candidate",
-   "distance": 0.623829,
+   "distance": 0.623618,
    "live_price": 43.68,
-   "live_mos": -0.860854,
-   "live_distance": 0.623829
+   "live_mos": -0.859815,
+   "live_distance": 0.623618
   },
   {
    "t": "9633.HK",
@@ -2438,8 +2438,8 @@
    "industry": "Beverages - Non-Alcoholic",
    "price": 48.8,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 70092914438.88281,
+   "fx": 0.127717,
+   "mcap_usd": 70094705457.56104,
    "roic_avg": 0.352184,
    "roic_min": 0.32267,
    "roic_hist": [
@@ -2451,19 +2451,19 @@
    "gm": 0.605259,
    "om": 0.399302,
    "nd_ebitda": -0.587817,
-   "fcf_yield": 0.030656,
+   "fcf_yield": 0.030673,
    "fcf_all_pos": true,
    "g": 0.1,
    "g_est": 0.1221,
    "rev_cagr": 0.164972,
-   "iv_usd": 50853990403.980835,
-   "mos": -0.378317,
+   "iv_usd": 50883717760.26265,
+   "mos": -0.377547,
    "fails": [],
    "status": "candidate",
-   "distance": 0.492134,
+   "distance": 0.49185,
    "live_price": 48.799999,
-   "live_mos": -0.378317,
-   "live_distance": 0.492134
+   "live_mos": -0.377547,
+   "live_distance": 0.49185
   },
   {
    "t": "2319.HK",
@@ -2473,8 +2473,8 @@
    "industry": "Packaged Foods",
    "price": 22.84,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 11260479239.91211,
+   "fx": 0.127717,
+   "mcap_usd": 11260766968.405151,
    "roic_avg": 0.056893,
    "roic_min": 0.027033,
    "roic_hist": [
@@ -2486,13 +2486,13 @@
    "gm": 0.398911,
    "om": 0.047168,
    "nd_ebitda": 0.062325,
-   "fcf_yield": 0.083773,
+   "fcf_yield": 0.08382,
    "fcf_all_pos": true,
    "g": 0.0,
    "g_est": 0.1663,
    "rev_cagr": -0.038735,
-   "iv_usd": 10766819442.843004,
-   "mos": -0.04585,
+   "iv_usd": 10773113326.077274,
+   "mos": -0.045266,
    "fails": [
     "平均 ROIC 6% < 15%"
    ],
@@ -2506,8 +2506,8 @@
    "industry": "Packaged Foods",
    "price": 13.5,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 9719631024.503906,
+   "fx": 0.127717,
+   "mcap_usd": 9719879381.143799,
    "roic_avg": 0.14994,
    "roic_min": 0.109921,
    "roic_hist": [
@@ -2519,13 +2519,13 @@
    "gm": 0.348203,
    "om": 0.092158,
    "nd_ebitda": 0.151151,
-   "fcf_yield": 0.078441,
+   "fcf_yield": 0.078485,
    "fcf_all_pos": true,
    "g": 0.001482,
    "g_est": 0.0455,
    "rev_cagr": 0.001482,
-   "iv_usd": 8794855907.27813,
-   "mos": -0.10515,
+   "iv_usd": 8799997053.782581,
+   "mos": -0.104532,
    "fails": [
     "平均 ROIC 15% < 15%",
     "毛利率 35% < 35%"
@@ -2540,8 +2540,8 @@
    "industry": "Packaged Foods",
    "price": 2.49,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 3689029643.668945,
+   "fx": 0.127717,
+   "mcap_usd": 3689123905.992737,
    "roic_avg": 0.186459,
    "roic_min": 0.173044,
    "roic_hist": [
@@ -2553,18 +2553,18 @@
    "gm": 0.463014,
    "om": 0.206919,
    "nd_ebitda": -1.449023,
-   "fcf_yield": 0.142739,
+   "fcf_yield": 0.142819,
    "fcf_all_pos": true,
    "g": 0.020964,
    "g_est": 0.0954,
    "rev_cagr": 0.020964,
-   "iv_usd": 6989177945.496321,
-   "mos": 0.47218,
+   "iv_usd": 6993263559.648765,
+   "mos": 0.472475,
    "fails": [],
    "status": "punch",
    "distance": 0.0,
    "live_price": 2.49,
-   "live_mos": 0.47218,
+   "live_mos": 0.472475,
    "live_distance": 0.0
   },
   {
@@ -2575,8 +2575,8 @@
    "industry": "Beverages - Brewers",
    "price": 6.375,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 10771363490.220703,
+   "fx": 0.127717,
+   "mcap_usd": 10771638720.796509,
    "roic_avg": 0.080568,
    "roic_min": 0.07467,
    "roic_hist": [
@@ -2588,13 +2588,13 @@
    "gm": 0.500867,
    "om": 0.168806,
    "nd_ebitda": -1.61752,
-   "fcf_yield": 0.059788,
+   "fcf_yield": 0.059787,
    "fcf_all_pos": true,
    "g": 0.0,
    "g_est": 0.068,
    "rev_cagr": -0.038179,
    "iv_usd": 7350396220.772929,
-   "mos": -0.465413,
+   "mos": -0.46545,
    "fails": [
     "平均 ROIC 8% < 15%"
    ],
@@ -2608,8 +2608,8 @@
    "industry": "Restaurants",
    "price": 9.99,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 6909403135.772461,
+   "fx": 0.127717,
+   "mcap_usd": 6909579685.287781,
    "roic_avg": 0.306366,
    "roic_min": 0.16522,
    "roic_hist": [
@@ -2621,13 +2621,13 @@
    "gm": 0.261464,
    "om": 0.139962,
    "nd_ebitda": -0.428084,
-   "fcf_yield": 0.084889,
+   "fcf_yield": 0.084937,
    "fcf_all_pos": true,
    "g": 0.0979,
    "g_est": 0.0979,
    "rev_cagr": 0.116723,
-   "iv_usd": 13668330544.332897,
-   "mos": 0.494495,
+   "iv_usd": 13676320543.321005,
+   "mos": 0.494778,
    "fails": [
     "毛利率 26% < 35%"
    ],
@@ -2641,8 +2641,8 @@
    "industry": "Tools & Accessories",
    "price": 134.1,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 31150134930.445312,
+   "fx": 0.127717,
+   "mcap_usd": 31150930880.705566,
    "roic_avg": 0.150694,
    "roic_min": 0.136675,
    "roic_hist": [
@@ -2654,19 +2654,19 @@
    "gm": 0.412328,
    "om": 0.091688,
    "nd_ebitda": 0.022672,
-   "fcf_yield": 0.044601,
+   "fcf_yield": 0.0446,
    "fcf_all_pos": true,
    "g": 0.048091,
    "g_est": 0.1572,
    "rev_cagr": 0.048091,
    "iv_usd": 22461793852.216755,
-   "mos": -0.386805,
+   "mos": -0.386841,
    "fails": [],
    "status": "candidate",
-   "distance": 0.495243,
+   "distance": 0.495256,
    "live_price": 134.100006,
-   "live_mos": -0.386805,
-   "live_distance": 0.495243
+   "live_mos": -0.386841,
+   "live_distance": 0.495256
   },
   {
    "t": "0027.HK",
@@ -2692,8 +2692,8 @@
    "industry": "Telecom Services",
    "price": 77.15,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 213652244432.25,
+   "fx": 0.127717,
+   "mcap_usd": 213657703688.20312,
    "roic_avg": 0.099219,
    "roic_min": 0.09717,
    "roic_hist": [
@@ -2705,13 +2705,13 @@
    "gm": 0.582274,
    "om": 0.170247,
    "nd_ebitda": -0.569224,
-   "fcf_yield": 0.053259,
+   "fcf_yield": 0.053289,
    "fcf_all_pos": true,
    "g": 0.031,
    "g_est": 0.031,
    "rev_cagr": 0.038649,
-   "iv_usd": 162431595355.7593,
-   "mos": -0.315337,
+   "iv_usd": 162526546840.7501,
+   "mos": -0.314602,
    "fails": [
     "平均 ROIC 10% < 15%"
    ],
@@ -2725,8 +2725,8 @@
    "industry": "Utilities - Regulated Electric",
    "price": 80.1,
    "ccy": "HKD",
-   "fx": 0.127714,
-   "mcap_usd": 25845299226.38672,
+   "fx": 0.127717,
+   "mcap_usd": 25845959627.142334,
    "roic_avg": 0.057938,
    "roic_min": 0.018188,
    "roic_hist": [
@@ -2743,7 +2743,7 @@
    "g": 0.0,
    "g_est": 0.0258,
    "rev_cagr": -0.043756,
-   "iv_usd": 11113375822.389217,
+   "iv_usd": 11113659792.086231,
    "mos": -1.325603,
    "fails": [
     "平均 ROIC 6% < 15%",
@@ -2849,7 +2849,8 @@
    "distance": 0.598081,
    "live_price": 1542.0,
    "live_mos": -0.741645,
-   "live_distance": 0.598081
+   "live_distance": 0.598081,
+   "stale": true
   },
   {
    "t": "000858.SZ",
@@ -2859,8 +2860,8 @@
    "industry": "Beverages - Wineries & Distilleries",
    "price": 77.61,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 45123211270.45654,
+   "fx": 0.149873,
+   "mcap_usd": 45149588625.84912,
    "roic_avg": 0.204026,
    "roic_min": 0.077868,
    "roic_hist": [
@@ -2877,7 +2878,7 @@
    "g": 0.0,
    "g_est": 0.1202,
    "rev_cagr": -0.181715,
-   "iv_usd": 47422454021.67159,
+   "iv_usd": 47450175429.08252,
    "mos": 0.048484,
    "fails": [
     "ROIC 曾低至 8%"
@@ -2892,8 +2893,8 @@
    "industry": "Beverages - Wineries & Distilleries",
    "price": 90.65,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 19985600747.41333,
+   "fx": 0.149873,
+   "mcap_usd": 19997283588.213135,
    "roic_avg": 0.246336,
    "roic_min": 0.209435,
    "roic_hist": [
@@ -2910,7 +2911,7 @@
    "g": 0.007995,
    "g_est": 0.1316,
    "rev_cagr": 0.007995,
-   "iv_usd": 9397632155.245146,
+   "iv_usd": 9403125662.383232,
    "mos": -1.126663,
    "fails": [],
    "status": "candidate",
@@ -2927,8 +2928,8 @@
    "industry": "Beverages - Wineries & Distilleries",
    "price": 154.7,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 28268843587.354736,
+   "fx": 0.149873,
+   "mcap_usd": 28285368504.638916,
    "roic_avg": 0.355784,
    "roic_min": 0.310472,
    "roic_hist": [
@@ -2945,7 +2946,7 @@
    "g": 0.0791,
    "g_est": 0.0791,
    "rev_cagr": 0.138837,
-   "iv_usd": 23767990773.973698,
+   "iv_usd": 23781884659.669353,
    "mos": -0.189366,
    "fails": [],
    "status": "candidate",
@@ -2962,8 +2963,8 @@
    "industry": "Beverages - Wineries & Distilleries",
    "price": 38.55,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 8698579264.279175,
+   "fx": 0.149873,
+   "mcap_usd": 8703664131.029663,
    "roic_avg": 0.141749,
    "roic_min": 0.04681,
    "roic_hist": [
@@ -2996,8 +2997,8 @@
    "industry": "Furnishings, Fixtures & Appliances",
    "price": 93.31,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 106646118408.87695,
+   "fx": 0.149873,
+   "mcap_usd": 104635053628.20508,
    "roic_avg": 0.159627,
    "roic_min": 0.15534,
    "roic_hist": [
@@ -3009,13 +3010,13 @@
    "gm": 0.267202,
    "om": 0.120603,
    "nd_ebitda": -0.282338,
-   "fcf_yield": 0.059276,
+   "fcf_yield": 0.060451,
    "fcf_all_pos": true,
    "g": 0.065,
    "g_est": 0.065,
    "rev_cagr": 0.098695,
-   "iv_usd": 115670015293.66461,
-   "mos": 0.078014,
+   "iv_usd": 115737631693.64507,
+   "mos": 0.095929,
    "fails": [
     "毛利率 27% < 35%"
    ],
@@ -3029,8 +3030,8 @@
    "industry": "Furnishings, Fixtures & Appliances",
    "price": 39.75,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 33350690913.411865,
+   "fx": 0.149873,
+   "mcap_usd": 33370186490.12378,
    "roic_avg": 0.156067,
    "roic_min": 0.140556,
    "roic_hist": [
@@ -3047,7 +3048,7 @@
    "g": 0.0,
    "g_est": 0.0582,
    "rev_cagr": -0.034543,
-   "iv_usd": 76360837701.88213,
+   "iv_usd": 76405475414.87788,
    "mos": 0.563249,
    "fails": [
     "毛利率 30% < 35%"
@@ -3062,8 +3063,8 @@
    "industry": "Furnishings, Fixtures & Appliances",
    "price": 23.86,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 33231947286.793213,
+   "fx": 0.149873,
+   "mcap_usd": 33251373450.385986,
    "roic_avg": 0.147206,
    "roic_min": 0.133207,
    "roic_hist": [
@@ -3080,7 +3081,7 @@
    "g": 0.0589,
    "g_est": 0.0589,
    "rev_cagr": 0.074703,
-   "iv_usd": 44952104635.450554,
+   "iv_usd": 44978381968.25177,
    "mos": 0.260725,
    "fails": [
     "平均 ROIC 15% < 15%",
@@ -3096,8 +3097,8 @@
    "industry": "Utilities - Renewable",
    "price": 30.64,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 112295336751.60156,
+   "fx": 0.149873,
+   "mcap_usd": 112360980439.69531,
    "roic_avg": 0.083219,
    "roic_min": 0.059522,
    "roic_hist": [
@@ -3114,7 +3115,7 @@
    "g": 0.077897,
    "g_est": 0.0954,
    "rev_cagr": 0.077897,
-   "iv_usd": 126766999064.75586,
+   "iv_usd": 126841102349.78893,
    "mos": 0.11416,
    "fails": [
     "平均 ROIC 8% < 15%",
@@ -3130,8 +3131,8 @@
    "industry": "Packaged Foods",
    "price": 37.21,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 32571558875.01709,
+   "fx": 0.149873,
+   "mcap_usd": 32590599000.04248,
    "roic_avg": 0.200811,
    "roic_min": 0.170395,
    "roic_hist": [
@@ -3148,7 +3149,7 @@
    "g": 0.040794,
    "g_est": 0.1121,
    "rev_cagr": 0.040794,
-   "iv_usd": 14838162498.395643,
+   "iv_usd": 14846836337.747349,
    "mos": -1.195121,
    "fails": [],
    "status": "candidate",
@@ -3165,8 +3166,8 @@
    "industry": "Packaged Foods",
    "price": 34.7,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 32876489445.46875,
+   "fx": 0.149873,
+   "mcap_usd": 32895707821.59375,
    "roic_avg": 0.115532,
    "roic_min": 0.105968,
    "roic_hist": [
@@ -3183,7 +3184,7 @@
    "g": 0.0,
    "g_est": 0.254,
    "rev_cagr": -0.01999,
-   "iv_usd": 19330965116.734188,
+   "iv_usd": 19342265281.829033,
    "mos": -0.700716,
    "fails": [
     "平均 ROIC 12% < 15%",
@@ -3199,8 +3200,8 @@
    "industry": "Beverages - Brewers",
    "price": 44.96,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 3259240882.855225,
+   "fx": 0.149873,
+   "mcap_usd": 3261146114.168701,
    "roic_avg": 1.558534,
    "roic_min": 1.259536,
    "roic_hist": [
@@ -3217,7 +3218,7 @@
    "g": 0.015957,
    "g_est": 0.1076,
    "rev_cagr": 0.015957,
-   "iv_usd": 4227347627.552409,
+   "iv_usd": 4229818778.155401,
    "mos": 0.22901,
    "fails": [],
    "status": "candidate",
@@ -3234,8 +3235,8 @@
    "industry": "Beverages - Brewers",
    "price": 59.39,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 12135577289.838257,
+   "fx": 0.149873,
+   "mcap_usd": 12142671298.133667,
    "roic_avg": 0.154156,
    "roic_min": 0.14842,
    "roic_hist": [
@@ -3252,7 +3253,7 @@
    "g": 0.003119,
    "g_est": 0.0066,
    "rev_cagr": 0.003119,
-   "iv_usd": 4089638729.323007,
+   "iv_usd": 4092029380.412621,
    "mos": -1.967396,
    "fails": [],
    "status": "candidate",
@@ -3269,8 +3270,8 @@
    "industry": "Packaged Foods",
    "price": 26.81,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 13913238291.182861,
+   "fx": 0.149873,
+   "mcap_usd": 13921371454.154541,
    "roic_avg": 0.191382,
    "roic_min": 0.169675,
    "roic_hist": [
@@ -3287,7 +3288,7 @@
    "g": 0.0,
    "g_est": null,
    "rev_cagr": -0.017692,
-   "iv_usd": 11030817571.040295,
+   "iv_usd": 11037265777.786886,
    "mos": -0.261306,
    "fails": [
     "毛利率 18% < 35%"
@@ -3310,8 +3311,8 @@
    "industry": "Medical Devices",
    "price": 187.09,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 33958770384.556885,
+   "fx": 0.149873,
+   "mcap_usd": 33978621421.96997,
    "roic_avg": 0.300314,
    "roic_min": 0.222387,
    "roic_hist": [
@@ -3328,7 +3329,7 @@
    "g": 0.031042,
    "g_est": 0.1628,
    "rev_cagr": 0.031042,
-   "iv_usd": 17339810264.647396,
+   "iv_usd": 17349946474.480713,
    "mos": -0.958428,
    "fails": [],
    "status": "candidate",
@@ -3345,8 +3346,8 @@
    "industry": "Medical Care Facilities",
    "price": 9.28,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 12900703833.31482,
+   "fx": 0.149873,
+   "mcap_usd": 12908245106.20398,
    "roic_avg": 0.172464,
    "roic_min": 0.155872,
    "roic_hist": [
@@ -3363,7 +3364,7 @@
    "g": 0.1,
    "g_est": 0.2114,
    "rev_cagr": 0.11535,
-   "iv_usd": 13754616832.139982,
+   "iv_usd": 13762657270.891018,
    "mos": 0.062082,
    "fails": [],
    "status": "candidate",
@@ -3388,8 +3389,8 @@
    "industry": "Drug Manufacturers - General",
    "price": 140.61,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 12706693248.724976,
+   "fx": 0.149873,
+   "mcap_usd": 12714121110.22351,
    "roic_avg": 0.186842,
    "roic_min": 0.140607,
    "roic_hist": [
@@ -3421,8 +3422,8 @@
    "industry": "Drug Manufacturers - Specialty & Generic",
    "price": 57.68,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 15415395722.174683,
+   "fx": 0.149873,
+   "mcap_usd": 15424406990.65564,
    "roic_avg": 0.10597,
    "roic_min": 0.071797,
    "roic_hist": [
@@ -3439,7 +3440,7 @@
    "g": 0.041203,
    "g_est": 0.0559,
    "rev_cagr": 0.041203,
-   "iv_usd": 9488214871.890583,
+   "iv_usd": 9493761330.32451,
    "mos": -0.624689,
    "fails": [
     "平均 ROIC 11% < 15%",
@@ -3463,8 +3464,8 @@
    "industry": "Specialty Retail",
    "price": 53.4,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 16619384829.297485,
+   "fx": 0.149873,
+   "mcap_usd": 16629099905.146606,
    "roic_avg": 0.101026,
    "roic_min": 0.06514,
    "roic_hist": [
@@ -3481,7 +3482,7 @@
    "g": 0.0,
    "g_est": 0.1723,
    "rev_cagr": -0.004548,
-   "iv_usd": 8181307582.687329,
+   "iv_usd": 8186090071.601762,
    "mos": -1.031385,
    "fails": [
     "平均 ROIC 10% < 15%",
@@ -3498,8 +3499,8 @@
    "industry": "Auto Parts",
    "price": 55.56,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 21718544537.32422,
+   "fx": 0.149873,
+   "mcap_usd": 21731240392.777344,
    "roic_avg": 0.155004,
    "roic_min": 0.129446,
    "roic_hist": [
@@ -3516,7 +3517,7 @@
    "g": 0.1,
    "g_est": 0.206,
    "rev_cagr": 0.176756,
-   "iv_usd": 20883215986.493725,
+   "iv_usd": 20895423539.863853,
    "mos": -0.04,
    "fails": [],
    "status": "candidate",
@@ -3533,8 +3534,8 @@
    "industry": "Advertising Agencies",
    "price": 5.66,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 12243918026.504517,
+   "fx": 0.149873,
+   "mcap_usd": 12251075366.775513,
    "roic_avg": 0.239904,
    "roic_min": 0.172915,
    "roic_hist": [
@@ -3551,7 +3552,7 @@
    "g": 0.0191,
    "g_est": 0.0191,
    "rev_cagr": 0.106222,
-   "iv_usd": 13832076387.189943,
+   "iv_usd": 13840162105.923376,
    "mos": 0.114817,
    "fails": [],
    "status": "candidate",
@@ -3568,8 +3569,8 @@
    "industry": "Business Equipment & Supplies",
    "price": 24.96,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 3423841645.980225,
+   "fx": 0.149873,
+   "mcap_usd": 3425843096.793701,
    "roic_avg": 0.176263,
    "roic_min": 0.144568,
    "roic_hist": [
@@ -3586,7 +3587,7 @@
    "g": 0.0513,
    "g_est": 0.0513,
    "rev_cagr": 0.078201,
-   "iv_usd": 4748078786.672956,
+   "iv_usd": 4750854337.394232,
    "mos": 0.2789,
    "fails": [
     "毛利率 18% < 35%"
@@ -3657,8 +3658,8 @@
    "industry": "Electrical Equipment & Parts",
    "price": 55.1,
    "ccy": "CNY",
-   "fx": 0.149786,
-   "mcap_usd": 22386209327.65869,
+   "fx": 0.149873,
+   "mcap_usd": 22399295475.180176,
    "roic_avg": 0.162681,
    "roic_min": 0.139394,
    "roic_hist": [
@@ -3675,7 +3676,7 @@
    "g": 0.1,
    "g_est": 0.2479,
    "rev_cagr": 0.251544,
-   "iv_usd": 12964142244.97038,
+   "iv_usd": 12971720601.601648,
    "mos": -0.726779,
    "fails": [
     "毛利率 29% < 35%"
@@ -3690,8 +3691,8 @@
    "industry": "Luxury Goods",
    "price": 388.0,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 204869250207.5625,
+   "fx": 1.078981,
+   "mcap_usd": 205399772275.5,
    "roic_avg": 0.172716,
    "roic_min": 0.136587,
    "roic_hist": [
@@ -3708,7 +3709,7 @@
    "g": 0.00679,
    "g_est": 0.0669,
    "rev_cagr": 0.00679,
-   "iv_usd": 183194290219.37607,
+   "iv_usd": 183668683587.74667,
    "mos": -0.118317,
    "fails": [],
    "status": "candidate",
@@ -3725,8 +3726,8 @@
    "industry": "Luxury Goods",
    "price": 1230.0,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 138464982476.54297,
+   "fx": 1.078981,
+   "mcap_usd": 138823546432.65625,
    "roic_avg": 0.263886,
    "roic_min": 0.240982,
    "roic_hist": [
@@ -3743,7 +3744,7 @@
    "g": 0.0781,
    "g_est": 0.0781,
    "rev_cagr": 0.113142,
-   "iv_usd": 91337094216.61832,
+   "iv_usd": 91573617482.331,
    "mos": -0.515978,
    "fails": [],
    "status": "candidate",
@@ -3760,8 +3761,8 @@
    "industry": "Household & Personal Products",
    "price": 461.25,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 264734747074.54688,
+   "fx": 1.078981,
+   "mcap_usd": 265420294687.625,
    "roic_avg": 0.170066,
    "roic_min": 0.149093,
    "roic_hist": [
@@ -3778,7 +3779,7 @@
    "g": 0.048105,
    "g_est": 0.1079,
    "rev_cagr": 0.048105,
-   "iv_usd": 124619859920.94609,
+   "iv_usd": 124942571043.89088,
    "mos": -1.124338,
    "fails": [],
    "status": "candidate",
@@ -3795,8 +3796,8 @@
    "industry": "Luxury Goods",
    "price": 167.52,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 22111544363.15918,
+   "fx": 1.078981,
+   "mcap_usd": 22168803625.976562,
    "roic_avg": 0.099381,
    "roic_min": 0.025807,
    "roic_hist": [
@@ -3813,7 +3814,7 @@
    "g": 0.0,
    "g_est": 0.4348,
    "rev_cagr": -0.103265,
-   "iv_usd": 27883129659.26067,
+   "iv_usd": 27955334812.51043,
    "mos": 0.206992,
    "fails": [
     "平均 ROIC 10% < 15%",
@@ -3829,8 +3830,8 @@
    "industry": "Medical Instruments & Supplies",
    "price": 169.95,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 83836652471.82422,
+   "fx": 1.078981,
+   "mcap_usd": 84053752862.40625,
    "roic_avg": 0.053672,
    "roic_min": 0.051603,
    "roic_hist": [
@@ -3847,7 +3848,7 @@
    "g": 0.051678,
    "g_est": 0.0819,
    "rev_cagr": 0.051678,
-   "iv_usd": 67266351092.531906,
+   "iv_usd": 67440541624.53251,
    "mos": -0.246339,
    "fails": [
     "平均 ROIC 5% < 15%"
@@ -3862,8 +3863,8 @@
    "industry": "Specialty Chemicals",
    "price": 184.84,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 126528643070.40234,
+   "fx": 1.078981,
+   "mcap_usd": 126858170981.09375,
    "roic_avg": 0.090739,
    "roic_min": 0.081903,
    "roic_hist": [
@@ -3880,8 +3881,8 @@
    "g": 0.0,
    "g_est": 0.1202,
    "rev_cagr": -0.034515,
-   "iv_usd": 32857873056.61775,
-   "mos": -2.850786,
+   "iv_usd": 32942960627.07727,
+   "mos": -2.850843,
    "fails": [
     "平均 ROIC 9% < 15%"
    ],
@@ -3895,8 +3896,8 @@
    "industry": "Specialty Industrial Machinery",
    "price": 226.0,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 142924112148.11133,
+   "fx": 1.078981,
+   "mcap_usd": 143294223306.60938,
    "roic_avg": 0.110947,
    "roic_min": 0.101034,
    "roic_hist": [
@@ -3913,7 +3914,7 @@
    "g": 0.055185,
    "g_est": 0.2063,
    "rev_cagr": 0.055185,
-   "iv_usd": 84078132200.04414,
+   "iv_usd": 84295857917.87587,
    "mos": -0.699896,
    "fails": [
     "平均 ROIC 11% < 15%"
@@ -3928,8 +3929,8 @@
    "industry": "Electrical Equipment & Parts",
    "price": 131.25,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 37021296628.23047,
+   "fx": 1.078981,
+   "mcap_usd": 37117165651.15625,
    "roic_avg": 0.103612,
    "roic_min": 0.097822,
    "roic_hist": [
@@ -3946,7 +3947,7 @@
    "g": 0.043679,
    "g_est": 0.1611,
    "rev_cagr": 0.043679,
-   "iv_usd": 22375781403.032898,
+   "iv_usd": 22433724924.61863,
    "mos": -0.654525,
    "fails": [
     "平均 ROIC 10% < 15%"
@@ -3961,8 +3962,8 @@
    "industry": "Software - Application",
    "price": 22.52,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 31851970313.748047,
+   "fx": 1.078981,
+   "mcap_usd": 31934453034.515625,
    "roic_avg": 0.101571,
    "roic_min": 0.091988,
    "roic_hist": [
@@ -3979,7 +3980,7 @@
    "g": 0.0325,
    "g_est": 0.0692,
    "rev_cagr": 0.0325,
-   "iv_usd": 22819350197.68044,
+   "iv_usd": 22878442369.11953,
    "mos": -0.395832,
    "fails": [
     "平均 ROIC 10% < 15%"
@@ -3994,8 +3995,8 @@
    "industry": "Consulting Services",
    "price": 32.72,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 15568639810.125732,
+   "fx": 1.078981,
+   "mcap_usd": 15608955801.80664,
    "roic_avg": 0.142425,
    "roic_min": 0.120448,
    "roic_hist": [
@@ -4012,7 +4013,7 @@
    "g": 0.045978,
    "g_est": 0.0829,
    "rev_cagr": 0.045978,
-   "iv_usd": 14729261329.80841,
+   "iv_usd": 14767403697.059547,
    "mos": -0.056987,
    "fails": [
     "平均 ROIC 14% < 15%"
@@ -4027,8 +4028,8 @@
    "industry": "Aerospace & Defense",
    "price": 325.4,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 144684378202.95703,
+   "fx": 1.078981,
+   "mcap_usd": 145059047683.34375,
    "roic_avg": 0.103544,
    "roic_min": -0.140062,
    "roic_hist": [
@@ -4045,7 +4046,7 @@
    "g": 0.1,
    "g_est": 0.2169,
    "rev_cagr": 0.16901,
-   "iv_usd": 99867623314.61905,
+   "iv_usd": 100126236932.7545,
    "mos": -0.448762,
    "fails": [
     "平均 ROIC 10% < 15%"
@@ -4060,8 +4061,8 @@
    "industry": "Aerospace & Defense",
    "price": 273.5,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 60500315123.47266,
+   "fx": 1.078981,
+   "mcap_usd": 60656984571.21875,
    "roic_avg": 0.175995,
    "roic_min": 0.155834,
    "roic_hist": [
@@ -4078,7 +4079,7 @@
    "g": 0.080078,
    "g_est": 0.1409,
    "rev_cagr": 0.080078,
-   "iv_usd": 56425139456.62411,
+   "iv_usd": 56571255975.51536,
    "mos": -0.072223,
    "fails": [
     "毛利率 26% < 35%"
@@ -4093,8 +4094,8 @@
    "industry": "Aerospace & Defense",
    "price": 202.6,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 172061984476.51172,
+   "fx": 1.078981,
+   "mcap_usd": 172507550024.90625,
    "roic_avg": 0.169336,
    "roic_min": 0.152764,
    "roic_hist": [
@@ -4111,7 +4112,7 @@
    "g": 0.077052,
    "g_est": 0.174,
    "rev_cagr": 0.077052,
-   "iv_usd": 86721149691.68288,
+   "iv_usd": 86945719672.88667,
    "mos": -0.984083,
    "fails": [
     "毛利率 15% < 35%"
@@ -4126,8 +4127,8 @@
    "industry": "Beverages - Wineries & Distilleries",
    "price": 71.12,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 19273960270.902832,
+   "fx": 1.078981,
+   "mcap_usd": 19323871427.652344,
    "roic_avg": 0.072258,
    "roic_min": 0.057509,
    "roic_hist": [
@@ -4144,7 +4145,7 @@
    "g": 0.0,
    "g_est": 0.0401,
    "rev_cagr": -0.081558,
-   "iv_usd": 14592580632.247435,
+   "iv_usd": 14630369056.062727,
    "mos": -0.320805,
    "fails": [
     "平均 ROIC 7% < 15%",
@@ -4160,8 +4161,8 @@
    "industry": "Packaged Foods",
    "price": 67.9,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 47066383502.762695,
+   "fx": 1.078981,
+   "mcap_usd": 47188264922.64844,
    "roic_avg": 0.078778,
    "roic_min": 0.051518,
    "roic_hist": [
@@ -4178,7 +4179,7 @@
    "g": 0.0,
    "g_est": 0.0711,
    "rev_cagr": -0.004576,
-   "iv_usd": 33459755591.112804,
+   "iv_usd": 33546401775.012516,
    "mos": -0.406657,
    "fails": [
     "平均 ROIC 8% < 15%"
@@ -4193,8 +4194,8 @@
    "industry": "Engineering & Construction",
    "price": 118.7,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 70271809311.92871,
+   "fx": 1.078981,
+   "mcap_usd": 70453782670.82031,
    "roic_avg": 0.096454,
    "roic_min": 0.091017,
    "roic_hist": [
@@ -4211,7 +4212,7 @@
    "g": 0.065884,
    "g_est": 0.0665,
    "rev_cagr": 0.065884,
-   "iv_usd": 158817484378.32394,
+   "iv_usd": 159228752443.93973,
    "mos": 0.557531,
    "fails": [
     "平均 ROIC 10% < 15%"
@@ -4242,8 +4243,8 @@
    "industry": "Semiconductor Equipment & Materials",
    "price": 1214.8,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 503880162951.8672,
+   "fx": 1.078981,
+   "mcap_usd": 505184992963.0625,
    "roic_avg": 0.393079,
    "roic_min": 0.323465,
    "roic_hist": [
@@ -4260,7 +4261,7 @@
    "g": 0.1,
    "g_est": 0.3773,
    "rev_cagr": 0.155511,
-   "iv_usd": 280864637229.60944,
+   "iv_usd": 281591954228.14685,
    "mos": -0.794032,
    "fails": [],
    "status": "candidate",
@@ -4285,8 +4286,8 @@
    "industry": "Specialty Business Services",
    "price": 93.88,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 22469602718.913574,
+   "fx": 1.078981,
+   "mcap_usd": 22527789196.816406,
    "roic_avg": 0.216757,
    "roic_min": 0.1925,
    "roic_hist": [
@@ -4303,7 +4304,7 @@
    "g": 0.039498,
    "g_est": 0.1071,
    "rev_cagr": 0.039498,
-   "iv_usd": 22274306412.09683,
+   "iv_usd": 22331987157.68284,
    "mos": -0.008768,
    "fails": [],
    "status": "candidate",
@@ -4320,8 +4321,8 @@
    "industry": "Software - Infrastructure",
    "price": 809.6,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 27503635849.993652,
+   "fx": 1.078981,
+   "mcap_usd": 27574858279.67578,
    "roic_avg": 0.221848,
    "roic_min": 0.203864,
    "roic_hist": [
@@ -4338,7 +4339,7 @@
    "g": 0.0,
    "g_est": 0.1911,
    "rev_cagr": -0.333391,
-   "iv_usd": 11111844801.994415,
+   "iv_usd": 11140619637.051321,
    "mos": -1.475164,
    "fails": [],
    "status": "candidate",
@@ -4355,8 +4356,8 @@
    "industry": "Beverages - Brewers",
    "price": 86.06,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 51668965737.45703,
+   "fx": 1.078981,
+   "mcap_usd": 51802765839.34375,
    "roic_avg": 0.085724,
    "roic_min": 0.069947,
    "roic_hist": [
@@ -4373,7 +4374,7 @@
    "g": 0.000394,
    "g_est": 0.0825,
    "rev_cagr": 0.000394,
-   "iv_usd": 32150150558.04264,
+   "iv_usd": 32233405435.68423,
    "mos": -0.607114,
    "fails": [
     "平均 ROIC 9% < 15%"
@@ -4388,8 +4389,8 @@
    "industry": "Specialty Chemicals",
    "price": 102.3,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 6499202170.265991,
+   "fx": 1.078981,
+   "mcap_usd": 6517370829.707031,
    "roic_avg": 0.101744,
    "roic_min": 0.073737,
    "roic_hist": [
@@ -4401,13 +4402,13 @@
    "gm": 0.249753,
    "om": 0.075516,
    "nd_ebitda": 3.026385,
-   "fcf_yield": 0.050004,
+   "fcf_yield": 0.049994,
    "fcf_all_pos": true,
    "g": 0.012688,
    "g_est": 0.0894,
    "rev_cagr": 0.012688,
-   "iv_usd": 4063299936.907775,
-   "mos": -0.599489,
+   "iv_usd": 4073822112.797981,
+   "mos": -0.599817,
    "fails": [
     "平均 ROIC 10% < 15%",
     "毛利率 25% < 35%",
@@ -4423,8 +4424,8 @@
    "industry": "Specialty Chemicals",
    "price": 117.55,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 30913328670.94336,
+   "fx": 1.078981,
+   "mcap_usd": 30993380718.953125,
    "roic_avg": 0.017051,
    "roic_min": -0.01704,
    "roic_hist": [
@@ -4441,7 +4442,7 @@
    "g": 0.024958,
    "g_est": 0.1509,
    "rev_cagr": 0.024958,
-   "iv_usd": 9571984229.482347,
+   "iv_usd": 9596771496.788422,
    "mos": -2.229563,
    "fails": [
     "平均 ROIC 2% < 15%"
@@ -4456,8 +4457,8 @@
    "industry": "Packaged Foods",
    "price": 87.31,
    "ccy": "CHF",
-   "fx": 1.15942,
-   "mcap_usd": 260383200609.48047,
+   "fx": 1.159757,
+   "mcap_usd": 260458724658.4004,
    "roic_avg": 0.291865,
    "roic_min": 0.235281,
    "roic_hist": [
@@ -4474,7 +4475,7 @@
    "g": 0.0,
    "g_est": 0.0602,
    "rev_cagr": -0.01752,
-   "iv_usd": 145472865255.25455,
+   "iv_usd": 145515059604.83755,
    "mos": -0.789909,
    "fails": [
     "净负债/EBITDA 2.9 > 2.5"
@@ -4505,8 +4506,8 @@
    "industry": "Confectioners",
    "price": 86300.0,
    "ccy": "CHF",
-   "fx": 1.15942,
-   "mcap_usd": 108681963964.08398,
+   "fx": 1.159757,
+   "mcap_usd": 108713487126.65332,
    "roic_avg": 0.120983,
    "roic_min": 0.109707,
    "roic_hist": [
@@ -4523,7 +4524,7 @@
    "g": 0.0496,
    "g_est": 0.0496,
    "rev_cagr": 0.059774,
-   "iv_usd": 3599126558.26571,
+   "iv_usd": 3600170483.563576,
    "mos": -29.196761,
    "fails": [
     "平均 ROIC 12% < 15%"
@@ -4538,8 +4539,8 @@
    "industry": "Luxury Goods",
    "price": 170.4,
    "ccy": "CHF",
-   "fx": 1.15942,
-   "mcap_usd": 116156543976.43945,
+   "fx": 1.159757,
+   "mcap_usd": 116190235138.11621,
    "roic_avg": 0.127811,
    "roic_min": 0.112917,
    "roic_hist": [
@@ -4551,13 +4552,13 @@
    "gm": 0.643979,
    "om": 0.207627,
    "nd_ebitda": -0.635354,
-   "fcf_yield": 0.035207,
+   "fcf_yield": 0.035288,
    "fcf_all_pos": true,
    "g": 0.039623,
    "g_est": 0.1344,
    "rev_cagr": 0.039623,
-   "iv_usd": 62156681229.02769,
-   "mos": -0.86877,
+   "iv_usd": 62317639943.077484,
+   "mos": -0.864484,
    "fails": [
     "平均 ROIC 13% < 15%"
    ],
@@ -4571,8 +4572,8 @@
    "industry": "Specialty Chemicals",
    "price": 191.95,
    "ccy": "CHF",
-   "fx": 1.15942,
-   "mcap_usd": 35705868482.80371,
+   "fx": 1.159757,
+   "mcap_usd": 35716224956.461426,
    "roic_avg": 0.114868,
    "roic_min": 0.099435,
    "roic_hist": [
@@ -4589,7 +4590,7 @@
    "g": 0.022052,
    "g_est": 0.1176,
    "rev_cagr": 0.022052,
-   "iv_usd": 20667908731.10279,
+   "iv_usd": 20673903450.218414,
    "mos": -0.727599,
    "fails": [
     "平均 ROIC 11% < 15%"
@@ -4604,8 +4605,8 @@
    "industry": "Specialty Chemicals",
    "price": 4268.0,
    "ccy": "CHF",
-   "fx": 1.15942,
-   "mcap_usd": 45680300137.265625,
+   "fx": 1.159757,
+   "mcap_usd": 45693549691.05469,
    "roic_avg": 0.123567,
    "roic_min": 0.107035,
    "roic_hist": [
@@ -4622,7 +4623,7 @@
    "g": 0.016358,
    "g_est": 0.076,
    "rev_cagr": 0.016358,
-   "iv_usd": 17966368077.609413,
+   "iv_usd": 17971579215.87959,
    "mos": -1.542545,
    "fails": [
     "平均 ROIC 12% < 15%"
@@ -4637,8 +4638,8 @@
    "industry": "Asset Management",
    "price": 585.0,
    "ccy": "CHF",
-   "fx": 1.15942,
-   "mcap_usd": 17487692152.50586,
+   "fx": 1.159757,
+   "mcap_usd": 17476975432.671753,
    "roic_avg": 0.274712,
    "roic_min": 0.258029,
    "roic_hist": [
@@ -4650,18 +4651,18 @@
    "gm": 0.818137,
    "om": 0.640297,
    "nd_ebitda": 1.374427,
-   "fcf_yield": 0.074823,
+   "fcf_yield": 0.07489,
    "fcf_all_pos": true,
    "g": 0.1,
    "g_est": 0.1033,
    "rev_cagr": 0.107077,
-   "iv_usd": 30967249226.360317,
-   "mos": 0.435284,
+   "iv_usd": 30976231265.293755,
+   "mos": 0.435794,
    "fails": [],
    "status": "punch",
    "distance": 0.0,
    "live_price": 585.0,
-   "live_mos": 0.435284,
+   "live_mos": 0.435794,
    "live_distance": 0.0
   },
   {
@@ -4672,8 +4673,8 @@
    "industry": "Specialty Industrial Machinery",
    "price": 301.2,
    "ccy": "CHF",
-   "fx": 1.15942,
-   "mcap_usd": 37285262286.09961,
+   "fx": 1.159757,
+   "mcap_usd": 37296076862.33301,
    "roic_avg": 0.186582,
    "roic_min": 0.13744,
    "roic_hist": [
@@ -4690,7 +4691,7 @@
    "g": 0.0,
    "g_est": 0.1096,
    "rev_cagr": -0.011862,
-   "iv_usd": 18301553047.213413,
+   "iv_usd": 18306861405.75733,
    "mos": -1.037273,
    "fails": [],
    "status": "candidate",
@@ -4707,8 +4708,8 @@
    "industry": "Integrated Freight & Logistics",
    "price": 223.0,
    "ccy": "CHF",
-   "fx": 1.15942,
-   "mcap_usd": 30705502715.134277,
+   "fx": 1.159757,
+   "mcap_usd": 30714408834.591064,
    "roic_avg": 0.428781,
    "roic_min": 0.262421,
    "roic_hist": [
@@ -4725,7 +4726,7 @@
    "g": 0.0,
    "g_est": 0.062,
    "rev_cagr": -0.146726,
-   "iv_usd": 20405636152.4245,
+   "iv_usd": 20411554799.477806,
    "mos": -0.504756,
    "fails": [],
    "status": "candidate",
@@ -4742,8 +4743,8 @@
    "industry": "Building Products & Equipment",
    "price": 582.6,
    "ccy": "CHF",
-   "fx": 1.15942,
-   "mcap_usd": 21857395039.98047,
+   "fx": 1.159757,
+   "mcap_usd": 21863734769.15039,
    "roic_avg": 0.248266,
    "roic_min": 0.220496,
    "roic_hist": [
@@ -4760,7 +4761,7 @@
    "g": 0.0,
    "g_est": 0.0716,
    "rev_cagr": -0.023031,
-   "iv_usd": 9289725407.9131,
+   "iv_usd": 9292419889.256433,
    "mos": -1.352857,
    "fails": [],
    "status": "candidate",
@@ -4777,8 +4778,8 @@
    "industry": "Software - Application",
    "price": 183.12,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 227462189158.23047,
+   "fx": 1.078981,
+   "mcap_usd": 228051217091.15625,
    "roic_avg": 0.090554,
    "roic_min": 0.064539,
    "roic_hist": [
@@ -4795,7 +4796,7 @@
    "g": 0.076256,
    "g_est": 0.1782,
    "rev_cagr": 0.076256,
-   "iv_usd": 180022554769.7894,
+   "iv_usd": 180488734725.71298,
    "mos": -0.263521,
    "fails": [
     "平均 ROIC 9% < 15%"
@@ -4810,8 +4811,8 @@
    "industry": "Financial Data & Stock Exchanges",
    "price": 308.4,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 59140198098.228516,
+   "fx": 1.078981,
+   "mcap_usd": 59293345435.671875,
    "roic_avg": 0.113888,
    "roic_min": 0.104942,
    "roic_hist": [
@@ -4828,7 +4829,7 @@
    "g": 0.0804,
    "g_est": 0.0804,
    "rev_cagr": 0.122022,
-   "iv_usd": 53580137665.415215,
+   "iv_usd": 53718886869.63123,
    "mos": -0.103771,
    "fails": [
     "平均 ROIC 11% < 15%"
@@ -4843,8 +4844,8 @@
    "industry": "Specialty Industrial Machinery",
    "price": 260.1,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 213917636449.3711,
+   "fx": 1.078981,
+   "mcap_usd": 214471589894.03125,
    "roic_avg": 0.112143,
    "roic_min": 0.083386,
    "roic_hist": [
@@ -4861,7 +4862,7 @@
    "g": 0.036448,
    "g_est": 0.1871,
    "rev_cagr": 0.036448,
-   "iv_usd": 193333063802.38037,
+   "iv_usd": 193833712175.45352,
    "mos": -0.106472,
    "fails": [
     "平均 ROIC 11% < 15%"
@@ -4876,8 +4877,8 @@
    "industry": "Footwear & Accessories",
    "price": 164.85,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 29993560277.348145,
+   "fx": 1.078981,
+   "mcap_usd": 30071230526.089844,
    "roic_avg": 0.092376,
    "roic_min": 0.020818,
    "roic_hist": [
@@ -4894,7 +4895,7 @@
    "g": 0.032959,
    "g_est": 0.2463,
    "rev_cagr": 0.032959,
-   "iv_usd": 4269661059.160508,
+   "iv_usd": 4280717620.417031,
    "mos": -6.024811,
    "fails": [
     "平均 ROIC 9% < 15%",
@@ -4910,8 +4911,8 @@
    "industry": "Household & Personal Products",
    "price": 79.92,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 18795111356.970703,
+   "fx": 1.078981,
+   "mcap_usd": 18804879786.214844,
    "roic_avg": 0.104419,
    "roic_min": 0.091923,
    "roic_hist": [
@@ -4923,13 +4924,13 @@
    "gm": 0.577142,
    "om": 0.140276,
    "nd_ebitda": -1.43262,
-   "fcf_yield": 0.018437,
+   "fcf_yield": 0.018476,
    "fcf_all_pos": true,
    "g": 0.038398,
    "g_est": 0.048,
    "rev_cagr": 0.038398,
-   "iv_usd": 5220164724.334983,
-   "mos": -2.600482,
+   "iv_usd": 5233682675.81732,
+   "mos": -2.593049,
    "fails": [
     "平均 ROIC 10% < 15%"
    ],
@@ -4943,8 +4944,8 @@
    "industry": "Specialty Chemicals",
    "price": 98.84,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 14592001509.637207,
+   "fx": 1.078981,
+   "mcap_usd": 14629788433.777344,
    "roic_avg": 0.064796,
    "roic_min": 0.049157,
    "roic_hist": [
@@ -4961,7 +4962,7 @@
    "g": 0.021947,
    "g_est": 0.0814,
    "rev_cagr": 0.021947,
-   "iv_usd": 8069701827.66647,
+   "iv_usd": 8090598838.305769,
    "mos": -0.808245,
    "fails": [
     "平均 ROIC 6% < 15%"
@@ -4976,8 +4977,8 @@
    "industry": "Specialty Industrial Machinery",
    "price": 628.0,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 7684416543.480469,
+   "fx": 1.078981,
+   "mcap_usd": 7704315833.15625,
    "roic_avg": 0.278233,
    "roic_min": 0.265392,
    "roic_hist": [
@@ -4994,7 +4995,7 @@
    "g": 0.0569,
    "g_est": 0.0569,
    "rev_cagr": 0.07203,
-   "iv_usd": 4070971181.073369,
+   "iv_usd": 4081513222.142533,
    "mos": -0.887613,
    "fails": [],
    "status": "candidate",
@@ -5011,8 +5012,8 @@
    "industry": "Medical Instruments & Supplies",
    "price": 31.68,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 2984441356.038208,
+   "fx": 1.078981,
+   "mcap_usd": 2992169758.413086,
    "roic_avg": 0.116505,
    "roic_min": 0.076475,
    "roic_hist": [
@@ -5027,9 +5028,9 @@
    "fcf_yield": 0.048056,
    "fcf_all_pos": true,
    "g": 0.053938,
-   "g_est": 0.3207,
+   "g_est": 0.4484,
    "rev_cagr": 0.053938,
-   "iv_usd": 2419978326.02061,
+   "iv_usd": 2426245015.162995,
    "mos": -0.233251,
    "fails": [
     "平均 ROIC 12% < 15%"
@@ -5044,8 +5045,8 @@
    "industry": "Aerospace & Defense",
    "price": 360.4,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 20894284808.5166,
+   "fx": 1.078981,
+   "mcap_usd": 20948391899.617188,
    "roic_avg": 0.102119,
    "roic_min": -0.02399,
    "roic_hist": [
@@ -5062,7 +5063,7 @@
    "g": 0.1,
    "g_est": 0.1031,
    "rev_cagr": 0.180253,
-   "iv_usd": 8481489049.673079,
+   "iv_usd": 8503452409.744262,
    "mos": -1.463516,
    "fails": [
     "平均 ROIC 10% < 15%",
@@ -5078,8 +5079,8 @@
    "industry": "Medical Instruments & Supplies",
    "price": 295.0,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 21922540773.358887,
+   "fx": 1.078981,
+   "mcap_usd": 21979310599.253906,
    "roic_avg": 0.089865,
    "roic_min": 0.038215,
    "roic_hist": [
@@ -5096,7 +5097,7 @@
    "g": 0.0,
    "g_est": 0.2098,
    "rev_cagr": -0.053658,
-   "iv_usd": 4853138558.755018,
+   "iv_usd": 4865706072.432982,
    "mos": -3.517188,
    "fails": [
     "平均 ROIC 9% < 15%",
@@ -5112,8 +5113,8 @@
    "industry": "Auto Manufacturers",
    "price": 380.25,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 71636607731.69824,
+   "fx": 1.078981,
+   "mcap_usd": 71822115323.66406,
    "roic_avg": 0.222642,
    "roic_min": 0.17957,
    "roic_hist": [
@@ -5130,7 +5131,7 @@
    "g": 0.1,
    "g_est": 0.1193,
    "rev_cagr": 0.122918,
-   "iv_usd": 35813787935.51445,
+   "iv_usd": 35906530037.20601,
    "mos": -1.000252,
    "fails": [],
    "status": "candidate",
@@ -5147,8 +5148,8 @@
    "industry": "Apparel Manufacturing",
    "price": 37.5,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 10976769240.87085,
+   "fx": 1.078981,
+   "mcap_usd": 11005194289.095703,
    "roic_avg": 0.189723,
    "roic_min": 0.169796,
    "roic_hist": [
@@ -5165,7 +5166,7 @@
    "g": 0.06364,
    "g_est": 0.0762,
    "rev_cagr": 0.06364,
-   "iv_usd": 14435181640.88678,
+   "iv_usd": 14472562469.915138,
    "mos": 0.239582,
    "fails": [],
    "status": "candidate",
@@ -5182,8 +5183,8 @@
    "industry": "Luxury Goods",
    "price": 82.9,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 6066723637.252441,
+   "fx": 1.078981,
+   "mcap_usd": 6082433807.355469,
    "roic_avg": 0.203595,
    "roic_min": 0.180459,
    "roic_hist": [
@@ -5200,7 +5201,7 @@
    "g": 0.1,
    "g_est": 0.1632,
    "rev_cagr": 0.152513,
-   "iv_usd": 2570451520.666837,
+   "iv_usd": 2577107869.801203,
    "mos": -1.360178,
    "fails": [],
    "status": "candidate",
@@ -5217,8 +5218,8 @@
    "industry": "Apparel Retail",
    "price": 58.64,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 196582141587.72656,
+   "fx": 1.078981,
+   "mcap_usd": 197091203656.1875,
    "roic_avg": 0.295564,
    "roic_min": 0.250188,
    "roic_hist": [
@@ -5235,7 +5236,7 @@
    "g": 0.069692,
    "g_est": 0.0978,
    "rev_cagr": 0.069692,
-   "iv_usd": 132887751769.56886,
+   "iv_usd": 133231873128.9282,
    "mos": -0.47931,
    "fails": [],
    "status": "candidate",
@@ -5252,8 +5253,8 @@
    "industry": "Information Technology Services",
    "price": 62.02,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 28032604778.759766,
+   "fx": 1.078981,
+   "mcap_usd": 28105197007.421875,
    "roic_avg": 0.144744,
    "roic_min": 0.083436,
    "roic_hist": [
@@ -5270,7 +5271,7 @@
    "g": 0.1,
    "g_est": 0.1294,
    "rev_cagr": 0.132573,
-   "iv_usd": 35308973782.46784,
+   "iv_usd": 35400408635.520935,
    "mos": 0.206077,
    "fails": [
     "平均 ROIC 14% < 15%"
@@ -5293,8 +5294,8 @@
    "industry": "Integrated Freight & Logistics",
    "price": 1451.0,
    "ccy": "DKK",
-   "fx": 0.144269,
-   "mcap_usd": 49869439505.70117,
+   "fx": 0.144346,
+   "mcap_usd": 49895930506.05078,
    "roic_avg": 0.118719,
    "roic_min": 0.059874,
    "roic_hist": [
@@ -5311,7 +5312,7 @@
    "g": 0.016236,
    "g_est": 0.2673,
    "rev_cagr": 0.016236,
-   "iv_usd": 34962559774.171745,
+   "iv_usd": 34981132134.16578,
    "mos": -0.426367,
    "fails": [
     "平均 ROIC 12% < 15%",
@@ -5328,8 +5329,8 @@
    "industry": "Medical Instruments & Supplies",
    "price": 479.3,
    "ccy": "DKK",
-   "fx": 0.144269,
-   "mcap_usd": 15583776742.890747,
+   "fx": 0.144346,
+   "mcap_usd": 15592054955.744873,
    "roic_avg": 0.144571,
    "roic_min": 0.103745,
    "roic_hist": [
@@ -5346,7 +5347,7 @@
    "g": 0.0742,
    "g_est": 0.0742,
    "rev_cagr": 0.086266,
-   "iv_usd": 12246812804.66747,
+   "iv_usd": 12253318398.584421,
    "mos": -0.272476,
    "fails": [
     "平均 ROIC 14% < 15%"
@@ -5361,8 +5362,8 @@
    "industry": "Luxury Goods",
    "price": 933.2,
    "ccy": "DKK",
-   "fx": 0.144269,
-   "mcap_usd": 10070540144.747314,
+   "fx": 0.144346,
+   "mcap_usd": 10075889687.175293,
    "roic_avg": 0.421869,
    "roic_min": 0.401785,
    "roic_hist": [
@@ -5379,7 +5380,7 @@
    "g": 0.0,
    "g_est": -0.2881,
    "rev_cagr": 0.071436,
-   "iv_usd": 8974167080.220053,
+   "iv_usd": 8978934221.491661,
    "mos": -0.12217,
    "fails": [],
    "status": "candidate",
@@ -5420,7 +5421,8 @@
     "平均 ROIC 13% < 15%",
     "净负债/EBITDA 3.2 > 2.5"
    ],
-   "status": "fail"
+   "status": "fail",
+   "stale": true
   },
   {
    "t": "NSIS-B.CO",
@@ -5430,8 +5432,8 @@
    "industry": "Specialty Chemicals",
    "price": 443.4,
    "ccy": "DKK",
-   "fx": 0.144269,
-   "mcap_usd": 29801529972.355957,
+   "fx": 0.144346,
+   "mcap_usd": 29817360756.674805,
    "roic_avg": 0.135497,
    "roic_min": 0.032374,
    "roic_hist": [
@@ -5443,13 +5445,13 @@
    "gm": 0.539133,
    "om": 0.195233,
    "nd_ebitda": -0.205235,
-   "fcf_yield": 0.027109,
+   "fcf_yield": 0.027165,
    "fcf_all_pos": true,
    "g": 0.1,
    "g_est": 0.1121,
    "rev_cagr": 0.208464,
-   "iv_usd": 19120281770.53928,
-   "mos": -0.558634,
+   "iv_usd": 19169794966.952003,
+   "mos": -0.555435,
    "fails": [
     "平均 ROIC 14% < 15%"
    ],
@@ -5463,8 +5465,8 @@
    "industry": "Specialty Industrial Machinery",
    "price": 188.65,
    "ccy": "SEK",
-   "fx": 0.095749,
-   "mcap_usd": 88155505505.58594,
+   "fx": 0.0958,
+   "mcap_usd": 88202549470.16797,
    "roic_avg": 0.217512,
    "roic_min": 0.197036,
    "roic_hist": [
@@ -5481,7 +5483,7 @@
    "g": 0.060048,
    "g_est": 0.2387,
    "rev_cagr": 0.060048,
-   "iv_usd": 44567936735.59428,
+   "iv_usd": 44591720303.33924,
    "mos": -0.978003,
    "fails": [],
    "status": "candidate",
@@ -5521,7 +5523,8 @@
    "fails": [
     "平均 ROIC 11% < 15%"
    ],
-   "status": "fail"
+   "status": "fail",
+   "stale": true
   },
   {
    "t": "EPI-A.ST",
@@ -5531,8 +5534,8 @@
    "industry": "Farm & Heavy Construction Machinery",
    "price": 234.7,
    "ccy": "SEK",
-   "fx": 0.095749,
-   "mcap_usd": 27184506418.36914,
+   "fx": 0.0958,
+   "mcap_usd": 27199013362.09082,
    "roic_avg": 0.180737,
    "roic_min": 0.15443,
    "roic_hist": [
@@ -5549,7 +5552,7 @@
    "g": 0.076526,
    "g_est": 0.2223,
    "rev_cagr": 0.076526,
-   "iv_usd": 16549890962.24635,
+   "iv_usd": 16558722770.081823,
    "mos": -0.642579,
    "fails": [],
    "status": "candidate",
@@ -5566,8 +5569,8 @@
    "industry": "Scientific & Technical Instruments",
    "price": 106.25,
    "ccy": "SEK",
-   "fx": 0.095749,
-   "mcap_usd": 27308995949.628906,
+   "fx": 0.0958,
+   "mcap_usd": 27323569326.876953,
    "roic_avg": 0.070331,
    "roic_min": 0.05193,
    "roic_hist": [
@@ -5579,13 +5582,13 @@
    "gm": 0.663035,
    "om": 0.171515,
    "nd_ebitda": 1.875748,
-   "fcf_yield": 0.033564,
+   "fcf_yield": 0.033633,
    "fcf_all_pos": true,
    "g": 0.016776,
    "g_est": 0.1008,
    "rev_cagr": 0.016776,
-   "iv_usd": 11803237676.203905,
-   "mos": -1.313687,
+   "iv_usd": 11833802917.468729,
+   "mos": -1.308942,
    "fails": [
     "平均 ROIC 7% < 15%"
    ],
@@ -5607,8 +5610,8 @@
    "industry": "Specialty Industrial Machinery",
    "price": 61.4,
    "ccy": "EUR",
-   "fx": 1.076195,
-   "mcap_usd": 34247325722.787598,
+   "fx": 1.078981,
+   "mcap_usd": 34336011370.07422,
    "roic_avg": 0.301797,
    "roic_min": 0.263296,
    "roic_hist": [
@@ -5625,7 +5628,7 @@
    "g": 0.01024,
    "g_est": 0.1212,
    "rev_cagr": 0.01024,
-   "iv_usd": 15363526643.847385,
+   "iv_usd": 15403311481.824041,
    "mos": -1.229132,
    "fails": [],
    "status": "candidate",
@@ -5642,8 +5645,8 @@
    "industry": "Beverages - Wineries & Distilleries",
    "price": 19.89,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 57114155037.67285,
+   "fx": 1.291973,
+   "mcap_usd": 57167287884.61182,
    "roic_avg": 0.127379,
    "roic_min": 0.085793,
    "roic_hist": [
@@ -5655,13 +5658,13 @@
    "gm": 0.594665,
    "om": 0.185206,
    "nd_ebitda": 3.339604,
-   "fcf_yield": 0.055941,
+   "fcf_yield": 0.055889,
    "fcf_all_pos": true,
    "g": 0.0,
    "g_est": 0.0542,
    "rev_cagr": -0.015014,
    "iv_usd": 36466639635.66694,
-   "mos": -0.566203,
+   "mos": -0.56766,
    "fails": [
     "平均 ROIC 13% < 15%",
     "净负债/EBITDA 3.3 > 2.5"
@@ -5676,8 +5679,8 @@
    "industry": "Household & Personal Products",
    "price": 50.98,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 141699281225.8379,
+   "fx": 1.291973,
+   "mcap_usd": 141831102947.0166,
    "roic_avg": 0.23546,
    "roic_min": 0.137507,
    "roic_hist": [
@@ -5689,19 +5692,19 @@
    "gm": 0.469457,
    "om": 0.19387,
    "nd_ebitda": 1.858236,
-   "fcf_yield": 0.051334,
+   "fcf_yield": 0.051419,
    "fcf_all_pos": true,
    "g": 0.0,
    "g_est": 0.0738,
    "rev_cagr": -0.056201,
-   "iv_usd": 83022939809.22594,
-   "mos": -0.706749,
+   "iv_usd": 83237933038.65991,
+   "mos": -0.703924,
    "fails": [],
    "status": "candidate",
-   "distance": 0.589863,
+   "distance": 0.589184,
    "live_price": 50.98,
-   "live_mos": -0.706749,
-   "live_distance": 0.589863
+   "live_mos": -0.703924,
+   "live_distance": 0.589184
   },
   {
    "t": "REL.L",
@@ -5711,8 +5714,8 @@
    "industry": "Specialty Business Services",
    "price": 32.55,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 72784456344.0586,
+   "fx": 1.291973,
+   "mcap_usd": 72852167148.42773,
    "roic_avg": 0.208639,
    "roic_min": 0.171614,
    "roic_hist": [
@@ -5729,7 +5732,7 @@
    "g": 0.038883,
    "g_est": 0.1155,
    "rev_cagr": 0.038883,
-   "iv_usd": 45094430501.684586,
+   "iv_usd": 45136381493.90473,
    "mos": -0.614045,
    "fails": [],
    "status": "candidate",
@@ -5746,8 +5749,8 @@
    "industry": "Financial Data & Stock Exchanges",
    "price": 104.4,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 64201329594.88965,
+   "fx": 1.291973,
+   "mcap_usd": 64261055584.29443,
    "roic_avg": 0.040361,
    "roic_min": 0.032787,
    "roic_hist": [
@@ -5764,7 +5767,7 @@
    "g": 0.064728,
    "g_est": 0.1414,
    "rev_cagr": 0.064728,
-   "iv_usd": 40448089312.66868,
+   "iv_usd": 40485717850.41044,
    "mos": -0.587252,
    "fails": [
     "平均 ROIC 4% < 15%"
@@ -5779,8 +5782,8 @@
    "industry": "Consulting Services",
    "price": 31.73,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 35812402560.73047,
+   "fx": 1.291973,
+   "mcap_usd": 35845718555.73242,
    "roic_avg": 0.136265,
    "roic_min": 0.109472,
    "roic_hist": [
@@ -5792,13 +5795,13 @@
    "gm": 0.554766,
    "om": 0.257904,
    "nd_ebitda": 1.712742,
-   "fcf_yield": 0.042248,
+   "fcf_yield": 0.042209,
    "fcf_all_pos": true,
    "g": 0.084599,
    "g_est": 0.1268,
    "rev_cagr": 0.084599,
    "iv_usd": 31970803518.742702,
-   "mos": -0.12016,
+   "mos": -0.121202,
    "fails": [
     "平均 ROIC 14% < 15%"
    ],
@@ -5835,7 +5838,8 @@
    "fails": [
     "平均 ROIC 12% < 15%"
    ],
-   "status": "fail"
+   "status": "fail",
+   "stale": true
   },
   {
    "t": "RMV.L",
@@ -5845,8 +5849,8 @@
    "industry": "Internet Content & Information",
    "price": 5.646,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 5166382601.348145,
+   "fx": 1.291973,
+   "mcap_usd": 5171188846.241455,
    "roic_avg": 2.692885,
    "roic_min": 2.384616,
    "roic_hist": [
@@ -5863,7 +5867,7 @@
    "g": 0.085234,
    "g_est": 0.1053,
    "rev_cagr": 0.085234,
-   "iv_usd": 6196283036.219373,
+   "iv_usd": 6202047389.345788,
    "mos": 0.166213,
    "fails": [],
    "status": "candidate",
@@ -5880,8 +5884,8 @@
    "industry": "Internet Content & Information",
    "price": 5.704,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 5557921516.436646,
+   "fx": 1.291973,
+   "mcap_usd": 5563092006.887512,
    "roic_avg": 0.465754,
    "roic_min": 0.402649,
    "roic_hist": [
@@ -5898,7 +5902,7 @@
    "g": 0.076671,
    "g_est": 0.1346,
    "rev_cagr": 0.076671,
-   "iv_usd": 7600921573.044092,
+   "iv_usd": 7607992650.29752,
    "mos": 0.268783,
    "fails": [],
    "status": "candidate",
@@ -5915,8 +5919,8 @@
    "industry": "Leisure",
    "price": 146.1,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 6239617761.060059,
+   "fx": 1.291973,
+   "mcap_usd": 6245422428.138428,
    "roic_avg": 0.625342,
    "roic_min": 0.576287,
    "roic_hist": [
@@ -5933,7 +5937,7 @@
    "g": 0.0594,
    "g_est": 0.0594,
    "rev_cagr": 0.119017,
-   "iv_usd": 4948507263.713339,
+   "iv_usd": 4953110820.902371,
    "mos": -0.260909,
    "fails": [],
    "status": "candidate",
@@ -5984,8 +5988,8 @@
    "industry": "Specialty Industrial Machinery",
    "price": 76.0,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 7239278988.002441,
+   "fx": 1.291973,
+   "mcap_usd": 7246013632.017822,
    "roic_avg": 0.102726,
    "roic_min": 0.091636,
    "roic_hist": [
@@ -6002,7 +6006,7 @@
    "g": 0.018749,
    "g_est": 0.1213,
    "rev_cagr": 0.018749,
-   "iv_usd": 3847503479.968459,
+   "iv_usd": 3851082782.041009,
    "mos": -0.881552,
    "fails": [
     "平均 ROIC 10% < 15%"
@@ -6017,8 +6021,8 @@
    "industry": "Industrial Distribution",
    "price": 72.2,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 12540753766.459229,
+   "fx": 1.291973,
+   "mcap_usd": 12552420330.552368,
    "roic_avg": 0.117074,
    "roic_min": 0.100165,
    "roic_hist": [
@@ -6035,7 +6039,7 @@
    "g": 0.0473,
    "g_est": 0.0473,
    "rev_cagr": 0.146044,
-   "iv_usd": 5253487166.125466,
+   "iv_usd": 5258374443.70682,
    "mos": -1.387129,
    "fails": [
     "平均 ROIC 12% < 15%"
@@ -6073,7 +6077,8 @@
    "fails": [
     "平均 ROIC 10% < 15%"
    ],
-   "status": "fail"
+   "status": "fail",
+   "stale": true
   },
   {
    "t": "BNZL.L",
@@ -6083,8 +6088,8 @@
    "industry": "Specialty Business Services",
    "price": 29.48,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 11814108083.802979,
+   "fx": 1.291973,
+   "mcap_usd": 11825098655.161743,
    "roic_avg": 0.112139,
    "roic_min": 0.102512,
    "roic_hist": [
@@ -6099,9 +6104,9 @@
    "fcf_yield": 0.09194,
    "fcf_all_pos": true,
    "g": 0.0,
-   "g_est": 0.0522,
+   "g_est": 0.0506,
    "rev_cagr": -0.005403,
-   "iv_usd": 12397342691.000736,
+   "iv_usd": 12408875840.904055,
    "mos": 0.047045,
    "fails": [
     "平均 ROIC 11% < 15%",
@@ -6125,8 +6130,8 @@
    "industry": "Aerospace & Defense",
    "price": 21.3,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 80318884914.1123,
+   "fx": 1.291973,
+   "mcap_usd": 80393604937.81982,
    "roic_avg": 0.129257,
    "roic_min": 0.117748,
    "roic_hist": [
@@ -6143,7 +6148,7 @@
    "g": 0.1,
    "g_est": 0.1425,
    "rev_cagr": 0.100539,
-   "iv_usd": 71146933386.24635,
+   "iv_usd": 71213120815.9526,
    "mos": -0.128916,
    "fails": [
     "平均 ROIC 13% < 15%"
@@ -6158,8 +6163,8 @@
    "industry": "Aerospace & Defense",
    "price": 14.246,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 149911804930.64453,
+   "fx": 1.291973,
+   "mcap_usd": 150051266697.70508,
    "roic_avg": 2.819018,
    "roic_min": 0.72976,
    "roic_hist": [
@@ -6175,7 +6180,7 @@
    "g": 0.1,
    "g_est": 0.156,
    "rev_cagr": 0.161897,
-   "iv_usd": 109362825900.7136,
+   "iv_usd": 109464565273.12596,
    "mos": -0.370775,
    "fails": [
     "毛利率 29% < 35%"
@@ -6190,8 +6195,8 @@
    "industry": "Drug Manufacturers - Specialty & Generic",
    "price": 3.659,
    "ccy": "GBP",
-   "fx": 1.290772,
-   "mcap_usd": 41290200208.64307,
+   "fx": 1.291973,
+   "mcap_usd": 41328612155.494385,
    "roic_avg": 0.062381,
    "roic_min": 0.049277,
    "roic_hist": [
@@ -6208,7 +6213,7 @@
    "g": 0.005253,
    "g_est": 0.0618,
    "rev_cagr": 0.005253,
-   "iv_usd": 33976677676.418068,
+   "iv_usd": 34008285911.071716,
    "mos": -0.215251,
    "fails": [
     "平均 ROIC 6% < 15%",
@@ -6233,5 +6238,5 @@
    "reason": "专利悬崖与研发不确定，超出能力圈"
   }
  ],
- "refreshed": "2026-12-12T13:34:20Z"
+ "refreshed": "2026-12-13T23:03:13Z"
 }
