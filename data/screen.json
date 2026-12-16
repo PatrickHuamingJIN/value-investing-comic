@@ -2214,9 +2214,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.425608,
-   "live_price": 351.200012,
-   "live_mos": -0.23272,
-   "live_distance": 0.43215
+   "live_price": 342.399994,
+   "live_mos": -0.201832,
+   "live_distance": 0.417556
   },
   {
    "t": "9988.HK",
@@ -2281,9 +2281,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.661865,
-   "live_price": 356.799988,
-   "live_mos": -1.069019,
-   "live_distance": 0.661675
+   "live_price": 351.600006,
+   "live_mos": -1.038866,
+   "live_distance": 0.656672
   },
   {
    "t": "1299.HK",
@@ -2325,8 +2325,8 @@
    "fails": [],
    "status": "punch",
    "distance": 0.0,
-   "live_price": 82.800003,
-   "live_mos": 0.508233,
+   "live_price": 80.650002,
+   "live_mos": 0.521002,
    "live_distance": 0.0
   },
   {
@@ -2426,9 +2426,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.623618,
-   "live_price": 43.98,
-   "live_mos": -0.872588,
-   "live_distance": 0.626186
+   "live_price": 43.360001,
+   "live_mos": -0.84619,
+   "live_distance": 0.620841
   },
   {
    "t": "9633.HK",
@@ -2461,9 +2461,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.49185,
-   "live_price": 48.759998,
-   "live_mos": -0.376418,
-   "live_distance": 0.491433
+   "live_price": 48.080002,
+   "live_mos": -0.357222,
+   "live_distance": 0.484241
   },
   {
    "t": "2319.HK",
@@ -2563,8 +2563,8 @@
    "fails": [],
    "status": "punch",
    "distance": 0.0,
-   "live_price": 2.44,
-   "live_mos": 0.483068,
+   "live_price": 2.34,
+   "live_mos": 0.504253,
    "live_distance": 0.0
   },
   {
@@ -2664,9 +2664,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.495256,
-   "live_price": 134.899994,
-   "live_mos": -0.395114,
-   "live_distance": 0.498249
+   "live_price": 130.300003,
+   "live_mos": -0.347542,
+   "live_distance": 0.480536
   },
   {
    "t": "0027.HK",
@@ -2847,9 +2847,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.598081,
-   "live_price": 1539.800049,
-   "live_mos": -0.73916,
-   "live_distance": 0.597507,
+   "live_price": 1514.02002,
+   "live_mos": -0.710043,
+   "live_distance": 0.590653,
    "stale": true
   },
   {
@@ -2916,9 +2916,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.670846,
-   "live_price": 92.059998,
-   "live_mos": -1.159742,
-   "live_distance": 0.675887
+   "live_price": 88.370003,
+   "live_mos": -1.073174,
+   "live_distance": 0.662354
   },
   {
    "t": "600809.SS",
@@ -2951,9 +2951,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.411451,
-   "live_price": 152.339996,
-   "live_mos": -0.171222,
-   "live_distance": 0.402334
+   "live_price": 148.199997,
+   "live_mos": -0.139393,
+   "live_distance": 0.385638
   },
   {
    "t": "002304.SZ",
@@ -3154,9 +3154,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.681111,
-   "live_price": 37.009998,
-   "live_mos": -1.183322,
-   "live_distance": 0.679388
+   "live_price": 36.130001,
+   "live_mos": -1.131409,
+   "live_distance": 0.671579
   },
   {
    "t": "600887.SS",
@@ -3223,9 +3223,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.092076,
-   "live_price": 45.84,
-   "live_mos": 0.21392,
-   "live_distance": 0.109506
+   "live_price": 44.950001,
+   "live_mos": 0.229182,
+   "live_distance": 0.091874
   },
   {
    "t": "600600.SS",
@@ -3258,9 +3258,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.764103,
-   "live_price": 59.330002,
-   "live_mos": -1.964398,
-   "live_distance": 0.763864
+   "live_price": 57.73,
+   "live_mos": -1.884455,
+   "live_distance": 0.75732
   },
   {
    "t": "000895.SZ",
@@ -3334,9 +3334,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.64257,
-   "live_price": 185.020004,
-   "live_mos": -0.93676,
-   "live_distance": 0.638572
+   "live_price": 184.309998,
+   "live_mos": -0.929327,
+   "live_distance": 0.637179
   },
   {
    "t": "300015.SZ",
@@ -3369,9 +3369,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.253666,
-   "live_price": 9.21,
-   "live_mos": 0.069157,
-   "live_distance": 0.247994
+   "live_price": 8.92,
+   "live_mos": 0.098467,
+   "live_distance": 0.223545
   },
   {
    "t": "600276.SS",
@@ -3522,9 +3522,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.326923,
-   "live_price": 57.080002,
-   "live_mos": -0.068452,
-   "live_distance": 0.344847
+   "live_price": 56.700001,
+   "live_mos": -0.061339,
+   "live_distance": 0.340456
   },
   {
    "t": "002027.SZ",
@@ -3557,9 +3557,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.209203,
-   "live_price": 5.66,
-   "live_mos": 0.114817,
-   "live_distance": 0.209203
+   "live_price": 5.62,
+   "live_mos": 0.121073,
+   "live_distance": 0.203575
   },
   {
    "t": "603899.SS",
@@ -3714,9 +3714,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.374059,
-   "live_price": 388.0,
-   "live_mos": -0.118317,
-   "live_distance": 0.374059
+   "live_price": 363.350006,
+   "live_mos": -0.047269,
+   "live_distance": 0.331595
   },
   {
    "t": "RMS.PA",
@@ -3749,9 +3749,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.538252,
-   "live_price": 1230.0,
-   "live_mos": -0.515978,
-   "live_distance": 0.538252
+   "live_price": 1170.0,
+   "live_mos": -0.442027,
+   "live_distance": 0.514572
   },
   {
    "t": "OR.PA",
@@ -3784,9 +3784,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.670486,
-   "live_price": 461.25,
-   "live_mos": -1.124338,
-   "live_distance": 0.670486
+   "live_price": 456.25,
+   "live_mos": -1.10131,
+   "live_distance": 0.666875
   },
   {
    "t": "KER.PA",
@@ -4266,9 +4266,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.609817,
-   "live_price": 1214.800049,
-   "live_mos": -0.794032,
-   "live_distance": 0.609817
+   "live_price": 1220.400024,
+   "live_mos": -0.802302,
+   "live_distance": 0.611608
   },
   {
    "t": "ASM.AS",
@@ -4309,9 +4309,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.306084,
-   "live_price": 93.879997,
-   "live_mos": -0.008768,
-   "live_distance": 0.306084
+   "live_price": 94.440002,
+   "live_mos": -0.014785,
+   "live_distance": 0.310199
   },
   {
    "t": "ADYEN.AS",
@@ -4344,9 +4344,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.71719,
-   "live_price": 809.599976,
-   "live_mos": -1.475164,
-   "live_distance": 0.71719
+   "live_price": 795.0,
+   "live_mos": -1.430528,
+   "live_distance": 0.711997
   },
   {
    "t": "HEIA.AS",
@@ -4661,8 +4661,8 @@
    "fails": [],
    "status": "punch",
    "distance": 0.0,
-   "live_price": 585.0,
-   "live_mos": 0.435794,
+   "live_price": 558.799988,
+   "live_mos": 0.461063,
    "live_distance": 0.0
   },
   {
@@ -4696,9 +4696,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.656403,
-   "live_price": 301.200012,
-   "live_mos": -1.037273,
-   "live_distance": 0.656403
+   "live_price": 296.600006,
+   "live_mos": -1.006159,
+   "live_distance": 0.651075
   },
   {
    "t": "KNIN.SW",
@@ -4731,9 +4731,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.534808,
-   "live_price": 223.0,
-   "live_mos": -0.504756,
-   "live_distance": 0.534808
+   "live_price": 208.0,
+   "live_mos": -0.403539,
+   "live_distance": 0.501261
   },
   {
    "t": "GEBN.SW",
@@ -4766,9 +4766,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.702489,
-   "live_price": 582.599976,
-   "live_mos": -1.352857,
-   "live_distance": 0.702489
+   "live_price": 574.0,
+   "live_mos": -1.318125,
+   "live_distance": 0.698032
   },
   {
    "t": "SAP.DE",
@@ -5000,9 +5000,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.629161,
-   "live_price": 628.0,
-   "live_mos": -0.887613,
-   "live_distance": 0.629161
+   "live_price": 607.0,
+   "live_mos": -0.824492,
+   "live_distance": 0.616332
   },
   {
    "t": "AFX.DE",
@@ -5136,9 +5136,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.650044,
-   "live_price": 380.25,
-   "live_mos": -1.000252,
-   "live_distance": 0.650044
+   "live_price": 371.0,
+   "live_mos": -0.951594,
+   "live_distance": 0.641319
   },
   {
    "t": "MONC.MI",
@@ -5171,9 +5171,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.079453,
-   "live_price": 37.5,
-   "live_mos": 0.239582,
-   "live_distance": 0.079453
+   "live_price": 35.16,
+   "live_mos": 0.287032,
+   "live_distance": 0.018188
   },
   {
    "t": "BC.MI",
@@ -5206,9 +5206,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.703412,
-   "live_price": 82.900002,
-   "live_mos": -1.360178,
-   "live_distance": 0.703412
+   "live_price": 73.699997,
+   "live_mos": -1.098252,
+   "live_distance": 0.666389
   },
   {
    "t": "ITX.MC",
@@ -5241,9 +5241,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.526806,
-   "live_price": 58.639999,
-   "live_mos": -0.47931,
-   "live_distance": 0.526806
+   "live_price": 57.84,
+   "live_mos": -0.459128,
+   "live_distance": 0.520261
   },
   {
    "t": "AMS.MC",
@@ -5385,9 +5385,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.376209,
-   "live_price": 933.200012,
-   "live_mos": -0.12217,
-   "live_distance": 0.376209
+   "live_price": 905.799988,
+   "live_mos": -0.089221,
+   "live_distance": 0.357339
   },
   {
    "t": "CARL-B.CO",
@@ -5488,9 +5488,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.646108,
-   "live_price": 188.649994,
-   "live_mos": -0.978003,
-   "live_distance": 0.646108
+   "live_price": 182.350006,
+   "live_mos": -0.911947,
+   "live_distance": 0.633881
   },
   {
    "t": "ASSA-B.ST",
@@ -5557,9 +5557,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.573841,
-   "live_price": 234.699997,
-   "live_mos": -0.642579,
-   "live_distance": 0.573841
+   "live_price": 227.100006,
+   "live_mos": -0.58939,
+   "live_distance": 0.559579
   },
   {
    "t": "HEXA-B.ST",
@@ -5633,9 +5633,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.685976,
-   "live_price": 61.400002,
-   "live_mos": -1.229132,
-   "live_distance": 0.685976
+   "live_price": 59.52,
+   "live_mos": -1.160878,
+   "live_distance": 0.676058
   },
   {
    "t": "DGE.L",
@@ -5702,9 +5702,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.589184,
-   "live_price": 51.32,
-   "live_mos": -0.715288,
-   "live_distance": 0.591905
+   "live_price": 50.66,
+   "live_mos": -0.693228,
+   "live_distance": 0.586589
   },
   {
    "t": "REL.L",
@@ -5737,9 +5737,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.566307,
-   "live_price": 32.66,
-   "live_mos": -0.6195,
-   "live_distance": 0.567768
+   "live_price": 32.04,
+   "live_mos": -0.588756,
+   "live_distance": 0.559404
   },
   {
    "t": "LSEG.L",
@@ -5872,9 +5872,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.160457,
-   "live_price": 5.61,
-   "live_mos": 0.171529,
-   "live_distance": 0.15507
+   "live_price": 5.468,
+   "live_mos": 0.192499,
+   "live_distance": 0.133128
   },
   {
    "t": "AUTO.L",
@@ -5907,9 +5907,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.042692,
-   "live_price": 5.716,
-   "live_mos": 0.267245,
-   "live_distance": 0.044701
+   "live_price": 5.662,
+   "live_mos": 0.274167,
+   "live_distance": 0.03559
   },
   {
    "t": "GAW.L",
@@ -5942,9 +5942,9 @@
    "fails": [],
    "status": "candidate",
    "distance": 0.444845,
-   "live_price": 146.6,
-   "live_mos": -0.265224,
-   "live_distance": 0.446738
+   "live_price": 145.9,
+   "live_mos": -0.259183,
+   "live_distance": 0.444084
   },
   {
    "t": "CPG.L",
@@ -6238,5 +6238,5 @@
    "reason": "专利悬崖与研发不确定，超出能力圈"
   }
  ],
- "refreshed": "2026-12-14T23:43:46Z"
+ "refreshed": "2026-12-16T09:55:46Z"
 }
