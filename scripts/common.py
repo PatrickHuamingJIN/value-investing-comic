@@ -107,6 +107,33 @@ def clean(x):
     return round(f, 6)
 
 
+def corporate_actions(ticker, period="1y"):
+    """Recent dividends [(date, per_share, ccy or None)] and splits [(date, ratio)].
+
+    Raises if the data cannot be fetched, so callers can retry on the next run.
+    """
+    for attempt in range(3):
+        try:
+            df = yf.Ticker(ticker).get_actions(period=period)
+            break
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
+    divs, splits = [], []
+    if df is None or not len(df):
+        return divs, splits
+    for ts, r in df.iterrows():
+        d = ts.strftime("%Y-%m-%d")
+        amt, ratio = clean(r.get("Dividends")), clean(r.get("Stock Splits"))
+        if amt:
+            fx = r.get("Dividends FX")
+            divs.append((d, amt, fx if isinstance(fx, str) and fx else None))
+        if ratio and ratio != 1:
+            splits.append((d, ratio))
+    return divs, splits
+
+
 def last_closes(tickers):
     """Latest close price (trading currency, pence-normalised) for each ticker."""
     out = {}

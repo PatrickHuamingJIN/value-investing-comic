@@ -17,7 +17,7 @@
 按巴菲特"一生 20 个打孔卡"标准自动筛选约 240 家美股、港股、A 股与欧股优质公司：
 
 - **每周**（北京时间周一 06:00）GitHub Actions 运行 `scripts/screen.py`：体检 ROIC、毛利率、负债、自由现金流，再用两段式 DCF 算安全边际。伟大公司 + 安全边际 ≥ 30% 即打孔，每孔投入 100 万美元，永不卖出，最多 20 孔。
-- **每个交易日**收盘后运行 `scripts/refresh.py`：刷新打孔卡市值与候选股的最新安全边际。
+- **每个交易日**收盘后运行 `scripts/refresh.py`：刷新打孔卡市值与候选股的最新安全边际，并记入打孔后的股息（税前、按除息日、不再投资）和拆股。
 - 数据来自 Yahoo Finance（`yfinance`），结果写入 `data/screen.json` 和 `data/portfolio.json`。
 - 股票池与"太难"筐（人工能力圈判断）在 `scripts/universe.py`，规则参数在 `scripts/common.py`。
 

@@ -147,7 +147,8 @@ footer b{color:var(--yellow)}
           <div class="stat"><b id="sHoles">-</b><span>已打孔</span></div>
           <div class="stat"><b id="sInv">-</b><span>累计投入</span></div>
           <div class="stat"><b id="sVal">-</b><span>当前市值</span></div>
-          <div class="stat"><b id="sRet">-</b><span>总收益</span></div>
+          <div class="stat"><b id="sDiv">-</b><span>累计股息</span></div>
+          <div class="stat"><b id="sRet">-</b><span>总收益（含股息）</span></div>
         </div>
       </div>
       <div class="holes" id="holes"></div>
@@ -159,13 +160,13 @@ footer b{color:var(--yellow)}
   <div class="wrap">
     <div class="chapter"><span class="no">TRACK</span><h2>市值走势</h2><span class="tag">每天刷新</span></div>
     <div class="box">
-      <svg class="chart" id="chart" viewBox="0 0 800 220" preserveAspectRatio="none" role="img" aria-label="打孔卡市值走势"></svg>
-      <div class="legend"><span><i style="background:var(--blue)"></i>打孔卡市值</span><span><i style="background:#999"></i>累计投入</span><span class="muted" id="chartNote"></span></div>
+      <svg class="chart" id="chart" viewBox="0 0 800 220" preserveAspectRatio="none" role="img" aria-label="打孔卡市值加累计股息走势"></svg>
+      <div class="legend"><span><i style="background:var(--blue)"></i>市值 + 累计股息</span><span><i style="background:#999"></i>累计投入</span><span class="muted" id="chartNote"></span></div>
     </div>
     <div class="tbl-wrap" style="margin-top:20px">
       <table>
-        <thead><tr><th>#</th><th>公司</th><th>打孔日</th><th class="num">打孔价</th><th class="num">最新价</th><th class="num">打孔时安全边际</th><th class="num">市值 (USD)</th><th class="num">收益</th></tr></thead>
-        <tbody id="holdBody"><tr><td colspan="8" class="empty">加载中…</td></tr></tbody>
+        <thead><tr><th>#</th><th>公司</th><th>打孔日</th><th class="num">打孔价</th><th class="num">最新价</th><th class="num">打孔时安全边际</th><th class="num">市值 (USD)</th><th class="num">股息 (USD)</th><th class="num">收益（含股息）</th></tr></thead>
+        <tbody id="holdBody"><tr><td colspan="9" class="empty">加载中…</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -205,7 +206,7 @@ footer b{color:var(--yellow)}
       <div class="rule"><b>④ 低负债</b>净负债 / EBITDA ≤ 2.5 倍。</div>
       <div class="rule"><b>⑤ 真金白银</b>近 4 年自由现金流每年都为正。</div>
       <div class="rule"><b>⑥ 安全边际 ≥ 30%</b>两段式现金流折现：折现率 10%、永续增长 2.5%；10 年增长率取"分析师预期"和"历史营收增速"中较低者，上限 10%。</div>
-      <div class="rule"><b>⑦ 打孔即永久</b>每孔投入 100 万美元（按当日汇率），永不卖出；20 个孔用完即止。</div>
+      <div class="rule"><b>⑦ 打孔即永久</b>每孔投入 100 万美元（按当日汇率），永不卖出；20 个孔用完即止。股息在除息日按税前金额计入收益，留作现金、不再投资。</div>
       <div class="rule"><b>⑧ 节奏</b>每周一（北京时间）自动筛选并打孔；每天收盘后刷新市值与候选价格。</div>
     </div>
     <p class="muted" id="stamp" style="margin-top:16px"></p>
@@ -230,27 +231,30 @@ const fmtDate=s=>s?new Date(s).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',
 
 async function getJSON(u){const r=await fetch(u+'?t='+Date.now());if(!r.ok)throw new Error(u);return r.json();}
 
+const holeRet=x=>(x.value+(x.div_usd||0))/1e6-1; // 含股息
 function renderCard(pf){
   const holes=pf.holes||[];
   document.getElementById('sHoles').textContent=holes.length+'/20';
   document.getElementById('sInv').textContent=usd(pf.invested||0);
   document.getElementById('sVal').textContent=usd(pf.value||0);
-  const ret=pf.invested?pf.value/pf.invested-1:null;
+  document.getElementById('sDiv').textContent=usd(pf.dividends||0);
+  const ret=pf.invested?(pf.value+(pf.dividends||0))/pf.invested-1:null;
   const r=document.getElementById('sRet');r.textContent=ret==null?'–':(ret>=0?'+':'')+pct(ret,1);r.className=ret==null?'':ret>=0?'pass':'fail';
   document.getElementById('cardTag').textContent=holes.length?`已用 ${holes.length} 孔 · 剩 ${20-holes.length} 孔`:'还没有好球，耐心等待';
   let h='';
   for(let i=0;i<20;i++){
     const x=holes[i];
-    if(x){const rr=x.value/1e6-1;
+    if(x){const rr=holeRet(x);
       h+=`<div class="hole on" title="${esc(x.n)} · ${esc(x.moat)}"><span class="num">${i+1}</span><div><div class="nm">${esc(x.n)}</div><div class="rt ${rr>=0?'up':'down'}">${rr>=0?'+':''}${pct(rr,1)}</div><div class="dt">${esc(x.date)}</div></div></div>`;
     }else h+=`<div class="hole"><span class="num">${i+1}</span>等待<br>好球</div>`;
   }
   document.getElementById('holes').innerHTML=h;
-  document.getElementById('holdBody').innerHTML=holes.length?holes.map((x,i)=>{const rr=x.value/1e6-1;return `<tr><td>${i+1}</td><td>${mkt(x.m)}<b>${esc(x.n)}</b> <span class="moat">${esc(x.t)}</span></td><td>${esc(x.date)}</td><td class="num">${num(x.price,2)} ${esc(x.ccy)}</td><td class="num">${num(x.last??x.price,2)}</td><td class="num">${pct(x.mos_at_entry)}</td><td class="num">${usd(x.value)}</td><td class="num ${rr>=0?'pass':'fail'}">${rr>=0?'+':''}${pct(rr,1)}</td></tr>`}).join(''):'<tr><td colspan="8" class="empty">打孔卡还是空的——巴菲特说：不挥棒也不会出局。</td></tr>';
+  document.getElementById('holdBody').innerHTML=holes.length?holes.map((x,i)=>{const rr=holeRet(x);return `<tr><td>${i+1}</td><td>${mkt(x.m)}<b>${esc(x.n)}</b> <span class="moat">${esc(x.t)}</span></td><td>${esc(x.date)}</td><td class="num">${num(x.price,2)} ${esc(x.ccy)}</td><td class="num">${num(x.last??x.price,2)}</td><td class="num">${pct(x.mos_at_entry)}</td><td class="num">${usd(x.value)}</td><td class="num" title="${esc((x.dividends||[]).map(d=>`${d.d} 每股 ${d.ps} ${d.ccy}`).join('；'))}">${usd(x.div_usd||0)}${(x.div_review||[]).length?' ⚠️ 待核实':''}</td><td class="num ${rr>=0?'pass':'fail'}">${rr>=0?'+':''}${pct(rr,1)}</td></tr>`}).join(''):'<tr><td colspan="9" class="empty">打孔卡还是空的——巴菲特说：不挥棒也不会出局。</td></tr>';
   renderChart(pf.history||[]);
 }
 
 function renderChart(hist){
+  hist=hist.map(h=>({...h,v:h.v+(h.div||0)})); // 含累计股息
   const svg=document.getElementById('chart');
   if(hist.length<1){svg.innerHTML='<text x="400" y="110" text-anchor="middle" font-size="16" fill="#888">暂无数据</text>';return;}
   const W=800,H=220,P=34;
