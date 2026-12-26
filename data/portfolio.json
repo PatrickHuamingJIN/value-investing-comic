@@ -15,8 +15,8 @@
    "mos_at_entry": 0.510335,
    "roic_at_entry": 0.188856,
    "last": 79.75,
-   "last_fx": 0.127577,
-   "value": 966801.595034,
+   "last_fx": 0.127588,
+   "value": 966884.955025,
    "splits": [],
    "dividends": [],
    "div_review": [],
@@ -35,8 +35,8 @@
    "mos_at_entry": 0.47218,
    "roic_at_entry": 0.186459,
    "last": 2.37,
-   "last_fx": 0.127577,
-   "value": 950786.216416,
+   "last_fx": 0.127588,
+   "value": 950868.195522,
    "splits": [],
    "dividends": [],
    "div_review": [],
@@ -75,8 +75,8 @@
    "mos_at_entry": 0.435284,
    "roic_at_entry": 0.274712,
    "last": 590.0,
-   "last_fx": 1.159353,
-   "value": 1008488.727157,
+   "last_fx": 1.155508,
+   "value": 1005144.06927,
    "splits": [],
    "dividends": [],
    "div_review": [],
@@ -217,11 +217,23 @@
     "BKNG": 984112.69,
     "PGHN.SW": 1008488.73
    }
+  },
+  {
+   "d": "2026-12-26",
+   "v": 3907009.91,
+   "div": 0.0,
+   "inv": 4000000,
+   "by": {
+    "2020.HK": 966884.96,
+    "0151.HK": 950868.2,
+    "BKNG": 984112.69,
+    "PGHN.SW": 1005144.07
+   }
   }
  ],
  "last_screen": "2026-12-21T01:00:28Z",
  "invested": 4000000,
- "value": 3910189.23,
- "updated": "2026-12-25T02:41:50Z",
+ "value": 3907009.91,
+ "updated": "2026-12-26T02:30:33Z",
  "dividends": 0.0
 }
